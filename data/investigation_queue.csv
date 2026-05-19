@@ -1,0 +1,1490 @@
+order_id,risk_score,risk_band,top_3_risk_reasons,recommended_action,device_reuse_count,pincode_reuse_count,coupon_discount_pct,payment_fail_count_before_success,refund_ratio,total_qty,evidence_high_discount_pct,evidence_payment_failures,evidence_device_reuse,evidence_pincode_reuse,evidence_refund_ratio,evidence_total_qty,priority_rank
+O000003524,57.961783439490446,High,"payment_fail_flag, high_refund_ratio, device_reuse_flag",Monitor,15,77,0.04368620721591296,2,1.0,8,0.04368620721591296,2,15,77,1.0,8,1
+O000001236,45.22292993630573,High,"payment_fail_flag, high_refund_ratio, pincode_reuse_flag",Monitor,1,77,0.012885746914266295,2,1.0,5,0.012885746914266295,2,1,77,1.0,5,2
+O000002115,39.490445859872615,High,"payment_fail_flag, high_refund_ratio, high_user_rto_flag",Monitor,1,24,0.04705824775790979,2,1.0,18,0.04705824775790979,2,1,24,1.0,18,3
+O000001559,38.853503184713375,High,"payment_fail_flag, high_refund_ratio, pincode_reuse_flag",Monitor,1,77,0.0,2,1.0,2,0.0,2,1,77,1.0,2,4
+O000001963,38.21656050955414,High,"payment_fail_flag, order_value_zscore_by_category, pincode_reuse_flag",Monitor,1,77,0.0,2,0.0,8,0.0,2,1,77,0.0,8,5
+O000001123,38.21656050955414,High,"payment_fail_flag, high_refund_ratio, device_reuse_flag",Monitor,15,77,0.0,2,0.8777718771048133,7,0.0,2,15,77,0.8777718771048133,7,6
+O000004619,35.6687898089172,High,"payment_fail_flag, high_refund_ratio, high_user_rto_flag",Monitor,1,24,0.0,2,1.0,3,0.0,2,1,24,1.0,3,7
+O000003104,35.6687898089172,High,"payment_fail_flag, high_refund_ratio, high_user_rto_flag",Monitor,1,21,0.0,2,1.0,1,0.0,2,1,21,1.0,1,8
+O000004110,35.6687898089172,High,"high_refund_ratio, high_user_rto_flag, pincode_mismatch_flag",Monitor,1,16,0.12329506049163905,0,1.0,1,0.12329506049163905,0,1,16,1.0,1,9
+O000004461,35.6687898089172,High,"payment_fail_flag, high_refund_ratio, high_user_rto_flag",Monitor,1,22,0.1282084156004,3,1.0,7,0.1282084156004,3,1,22,1.0,7,10
+O000003873,35.6687898089172,High,"payment_fail_flag, high_refund_ratio, high_user_rto_flag",Monitor,1,31,0.112052350858321,2,1.0,3,0.112052350858321,2,1,31,1.0,3,11
+O000000814,35.6687898089172,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,9,0.0,0,15,77,0.0,9,12
+O000004057,35.6687898089172,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.31552111467299393,0,0.0,2,0.31552111467299393,0,15,77,0.0,2,13
+O000002041,35.6687898089172,High,"payment_fail_flag, high_refund_ratio, high_user_rto_flag",Monitor,1,55,0.0,4,1.0,3,0.0,4,1,55,1.0,3,14
+O000000060,35.6687898089172,High,"payment_fail_flag, order_value_zscore_by_category, high_user_rto_flag",Monitor,1,21,0.018514699004686812,2,0.0,25,0.018514699004686812,2,1,21,0.0,25,15
+O000001063,35.6687898089172,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.07194632803928269,0,0.0,5,0.07194632803928269,0,15,77,0.0,5,16
+O000003275,35.031847133757964,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,1,0.0,7,0.0,1,15,77,0.0,7,17
+O000003194,35.031847133757964,High,"payment_fail_flag, high_refund_ratio, pincode_reuse_flag",Monitor,1,77,0.15876191111238122,2,0.8723621087277353,6,0.15876191111238122,2,1,77,0.8723621087277353,6,18
+O000000023,33.12101910828026,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.0,0,1.0,1,0.0,0,1,28,1.0,1,19
+O000000256,32.48407643312102,High,"high_refund_ratio, pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.01874604575597335,1,1.0,4,0.01874604575597335,1,1,77,1.0,4,20
+O000003442,32.48407643312102,High,"high_refund_ratio, device_reuse_flag, shared_ip_flag",Monitor,15,77,0.0,0,1.0,8,0.0,0,15,77,1.0,8,21
+O000004059,32.48407643312102,High,"high_refund_ratio, pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.029062867826920937,0,1.0,3,0.029062867826920937,0,1,77,1.0,3,22
+O000001148,32.48407643312102,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,5,0.0,0,15,77,0.0,5,23
+O000001215,32.48407643312102,High,"high_refund_ratio, shared_ip_flag, high_user_rto_flag",Monitor,14,74,0.0,0,1.0,2,0.0,0,14,74,1.0,2,24
+O000002662,32.48407643312102,High,"high_refund_ratio, pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.0,0,1.0,5,0.0,0,1,77,1.0,5,25
+O000004371,32.48407643312102,High,"high_refund_ratio, pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.0,0,1.0,3,0.0,0,1,77,1.0,3,26
+O000003264,32.48407643312102,High,"high_refund_ratio, high_user_rto_flag, pincode_mismatch_flag",Monitor,1,16,0.0,0,1.0,5,0.0,0,1,16,1.0,5,27
+O000000750,31.847133757961785,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.2436267248772121,0,0.0,2,0.2436267248772121,0,15,77,0.0,2,28
+O000000411,31.21019108280255,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,23,0.0,0,1.0,2,0.0,0,1,23,1.0,2,29
+O000000660,31.21019108280255,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,26,0.0,0,1.0,5,0.0,0,1,26,1.0,5,30
+O000001604,29.93630573248408,High,"payment_fail_flag, high_refund_ratio, new_user_flag",Monitor,1,16,0.0,2,1.0,1,0.0,2,1,16,1.0,1,31
+O000001048,29.93630573248408,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,20,0.0,0,1.0,5,0.0,0,1,20,1.0,5,32
+O000000357,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.0,1,1.0,1,0.0,1,1,24,1.0,1,33
+O000001059,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.03942119178146994,0,1.0,2,0.03942119178146994,0,1,28,1.0,2,34
+O000004263,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.21893143943042795,0,1.0,1,0.21893143943042795,0,1,21,1.0,1,35
+O000002945,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,29,0.0,0,1.0,10,0.0,0,1,29,1.0,10,36
+O000000293,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,20,0.0,0,1.0,5,0.0,0,1,20,1.0,5,37
+O000003544,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,36,0.0,0,1.0,2,0.0,0,1,36,1.0,2,38
+O000000771,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,29,0.0,0,1.0,4,0.0,0,1,29,1.0,4,39
+O000003315,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,59,0.0,0,1.0,5,0.0,0,1,59,1.0,5,40
+O000000405,29.299363057324843,High,"payment_fail_flag, pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.0,6,0.0,3,0.0,6,1,77,0.0,3,41
+O000004102,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,55,0.0,1,1.0,2,0.0,1,1,55,1.0,2,42
+O000002149,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,36,0.0,0,1.0,7,0.0,0,1,36,1.0,7,43
+O000001967,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.0,1,1.0,1,0.0,1,1,24,1.0,1,44
+O000003558,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.0,0,1.0,1,0.0,0,1,28,1.0,1,45
+O000001456,29.299363057324843,High,"payment_fail_flag, high_refund_ratio, pincode_mismatch_flag",Monitor,1,16,0.04515341323681339,3,1.0,9,0.04515341323681339,3,1,16,1.0,9,46
+O000000573,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,18,0.0,1,1.0,10,0.0,1,1,18,1.0,10,47
+O000002479,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,17,0.0,0,1.0,4,0.0,0,1,17,1.0,4,48
+O000003834,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,76,0.0,1,1.0,9,0.0,1,1,76,1.0,9,49
+O000000993,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,66,0.0,0,1.0,5,0.0,0,1,66,1.0,5,50
+O000000600,29.299363057324843,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,4,0.9572371035688737,1,0.0,4,1,28,0.9572371035688737,1,51
+O000004019,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,55,0.0,0,1.0,7,0.0,0,1,55,1.0,7,52
+O000001526,29.299363057324843,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.0,0,1.0,3,0.0,0,1,21,1.0,3,53
+O000000977,28.662420382165607,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,66,0.02708439837087344,3,0.8627324070110971,4,0.02708439837087344,3,1,66,0.8627324070110971,4,54
+O000004025,28.662420382165607,High,"payment_fail_flag, device_reuse_flag, shared_ip_flag",Monitor,15,77,0.03784349595188124,2,0.0,5,0.03784349595188124,2,15,77,0.0,5,55
+O000002372,28.662420382165607,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,59,0.018723932774840028,2,0.9308846843093637,4,0.018723932774840028,2,1,59,0.9308846843093637,4,56
+O000003518,28.662420382165607,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,3,0.8831734296249012,1,0.0,3,1,28,0.8831734296249012,1,57
+O000000446,28.662420382165607,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,8,0.0,0,15,77,0.0,8,58
+O000000416,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,59,0.0,0,1.0,4,0.0,0,1,59,1.0,4,59
+O000001597,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.0,0,1.0,9,0.0,0,1,25,1.0,9,60
+O000003364,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.03842163906712261,0,1.0,4,0.03842163906712261,0,1,21,1.0,4,61
+O000004522,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.0,0,1.0,9,0.0,0,1,21,1.0,9,62
+O000003896,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,62,0.0,0,1.0,6,0.0,0,1,62,1.0,6,63
+O000000945,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,27,0.0,0,1.0,1,0.0,0,1,27,1.0,1,64
+O000000227,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,31,0.0,0,1.0,8,0.0,0,1,31,1.0,8,65
+O000003274,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.0,0,1.0,6,0.0,0,1,25,1.0,6,66
+O000000948,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,18,0.0,1,1.0,10,0.0,1,1,18,1.0,10,67
+O000002491,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,20,0.011910788196408898,0,1.0,6,0.011910788196408898,0,1,20,1.0,6,68
+O000002330,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,20,0.0,0,1.0,10,0.0,0,1,20,1.0,10,69
+O000001581,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,76,0.0,0,1.0,6,0.0,0,1,76,1.0,6,70
+O000001634,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,63,0.0,0,1.0,3,0.0,0,1,63,1.0,3,71
+O000001261,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.05069939819814339,0,1.0,9,0.05069939819814339,0,1,21,1.0,9,72
+O000002752,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.07295764200901027,0,1.0,5,0.07295764200901027,0,1,28,1.0,5,73
+O000002509,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,16,0.0,0,1.0,3,0.0,0,1,16,1.0,3,74
+O000000859,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,23,0.0,0,1.0,8,0.0,0,1,23,1.0,8,75
+O000003371,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,20,0.0,0,1.0,2,0.0,0,1,20,1.0,2,76
+O000002745,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,22,0.0,0,1.0,1,0.0,0,1,22,1.0,1,77
+O000002160,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.0,0,1.0,3,0.0,0,1,25,1.0,3,78
+O000004206,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,59,0.03868591677885582,0,1.0,7,0.03868591677885582,0,1,59,1.0,7,79
+O000001657,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.0,1,1.0,2,0.0,1,1,25,1.0,2,80
+O000001486,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,31,0.027460658030594835,0,1.0,6,0.027460658030594835,0,1,31,1.0,6,81
+O000004300,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.016638713627772007,0,1.0,8,0.016638713627772007,0,1,25,1.0,8,82
+O000002418,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.0,0,1.0,5,0.0,0,1,28,1.0,5,83
+O000001589,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.00978210364138808,0,1.0,7,0.00978210364138808,0,1,21,1.0,7,84
+O000003405,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,63,0.0,1,1.0,11,0.0,1,1,63,1.0,11,85
+O000001609,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,74,0.06697663453127742,0,1.0,9,0.06697663453127742,0,1,74,1.0,9,86
+O000001427,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,27,0.0,0,1.0,9,0.0,0,1,27,1.0,9,87
+O000002929,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,74,0.0,0,1.0,6,0.0,0,1,74,1.0,6,88
+O000000863,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.0,0,1.0,5,0.0,0,1,28,1.0,5,89
+O000000554,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,63,0.0,0,1.0,6,0.0,0,1,63,1.0,6,90
+O000004279,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,26,0.0,0,1.0,7,0.0,0,1,26,1.0,7,91
+O000002696,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,23,0.0,0,1.0,8,0.0,0,1,23,1.0,8,92
+O000000133,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.0,0,1.0,6,0.0,0,1,21,1.0,6,93
+O000002606,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,17,0.03521793917298418,0,1.0,8,0.03521793917298418,0,1,17,1.0,8,94
+O000003934,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,17,0.0,0,1.0,1,0.0,0,1,17,1.0,1,95
+O000001786,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.1999936175644626,0,1.0,1,0.1999936175644626,0,1,25,1.0,1,96
+O000003346,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,66,0.0,0,1.0,8,0.0,0,1,66,1.0,8,97
+O000002117,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,35,0.11488805595048324,0,1.0,2,0.11488805595048324,0,1,35,1.0,2,98
+O000002863,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,17,0.0,0,1.0,5,0.0,0,1,17,1.0,5,99
+O000002181,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,27,0.0,0,1.0,5,0.0,0,1,27,1.0,5,100
+O000004167,26.114649681528665,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,63,0.0,0,1.0,8,0.0,0,1,63,1.0,8,101
+O000001367,25.477707006369428,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,1,0.0,0,15,77,0.0,1,102
+O000001144,25.477707006369428,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.20390851848226813,0,0.0,5,0.20390851848226813,0,15,77,0.0,5,103
+O000001274,25.477707006369428,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,6,0.0,0,15,77,0.0,6,104
+O000004574,25.477707006369428,High,"order_value_zscore_by_category, high_refund_ratio, high_user_refund_flag",Monitor,1,18,0.0,0,0.9306731475814632,8,0.0,0,1,18,0.9306731475814632,8,105
+O000000728,25.477707006369428,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,59,0.0,2,0.0,1,0.0,2,1,59,0.0,1,106
+O000003548,25.477707006369428,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,29,0.0,2,0.9211297718589555,3,0.0,2,1,29,0.9211297718589555,3,107
+O000000321,25.477707006369428,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.0,2,0.0,5,0.0,2,1,24,0.0,5,108
+O000001747,25.477707006369428,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,7,0.0,0,15,77,0.0,7,109
+O000002364,25.477707006369428,High,"payment_fail_flag, pincode_reuse_flag, high_user_refund_flag",Monitor,1,77,0.0,2,0.0,9,0.0,2,1,77,0.0,9,110
+O000004018,25.477707006369428,High,"high_refund_ratio, shared_ip_flag, high_user_refund_flag",Monitor,11,76,0.015471302281398234,1,0.8650350903107998,7,0.015471302281398234,1,11,76,0.8650350903107998,7,111
+O000004124,25.477707006369428,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,55,0.0,2,0.9614089745939304,3,0.0,2,1,55,0.9614089745939304,3,112
+O000002120,25.477707006369428,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.0,2,0.0,3,0.0,2,1,24,0.0,3,113
+O000002153,25.477707006369428,High,"payment_fail_flag, high_refund_ratio, high_user_refund_flag",Monitor,1,24,0.03210259132117144,2,0.8450133996090675,4,0.03210259132117144,2,1,24,0.8450133996090675,4,114
+O000002895,25.477707006369428,High,"order_value_zscore_by_category, high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,0,0.9535834918259387,8,0.0,0,1,28,0.9535834918259387,8,115
+O000000105,24.840764331210192,High,"high_refund_ratio, high_user_rto_flag, high_session_burst_flag",Monitor,1,17,0.02972088375047832,0,1.0,4,0.02972088375047832,0,1,17,1.0,4,116
+O000000084,24.203821656050955,High,"payment_fail_flag, pincode_reuse_flag, high_session_burst_flag",Monitor,1,77,0.0,6,0.0,8,0.0,6,1,77,0.0,8,117
+O000001401,24.203821656050955,High,"high_user_rto_flag, high_user_refund_flag, high_session_burst_flag",Monitor,1,23,0.0,0,0.0,5,0.0,0,1,23,0.0,5,118
+O000001073,23.566878980891723,High,"order_value_zscore_by_category, high_user_refund_flag, qty_outlier_flag",Monitor,1,28,0.002682788676557095,1,0.0,14,0.002682788676557095,1,1,28,0.0,14,119
+O000002860,22.929936305732486,High,"order_value_zscore_by_category, high_user_refund_flag, qty_outlier_flag",Monitor,1,59,0.0,0,0.0,18,0.0,0,1,59,0.0,18,120
+O000004225,22.929936305732486,High,"shared_ip_flag, high_user_rto_flag, rto_flag",Monitor,14,74,0.0,0,0.0,2,0.0,0,14,74,0.0,2,121
+O000001071,22.929936305732486,High,"payment_fail_flag, order_value_zscore_by_category, new_user_flag",Monitor,1,36,0.0,2,0.0,7,0.0,2,1,36,0.0,7,122
+O000000485,22.929936305732486,High,"order_value_zscore_by_category, high_user_rto_flag, rto_flag",Monitor,1,55,0.0,0,0.0,8,0.0,0,1,55,0.0,8,123
+O000001343,22.929936305732486,High,"high_refund_ratio, high_user_refund_flag, rto_flag",Monitor,1,74,0.12317789104669181,0,1.0,4,0.12317789104669181,0,1,74,1.0,4,124
+O000001424,22.929936305732486,High,"high_refund_ratio, high_user_rto_flag, rto_flag",Monitor,1,28,0.0,1,1.0,12,0.0,1,1,28,1.0,12,125
+O000000021,22.929936305732486,High,"payment_fail_flag, high_user_rto_flag, new_user_flag",Monitor,1,59,0.0,2,0.0,4,0.0,2,1,59,0.0,4,126
+O000001224,22.929936305732486,High,"payment_fail_flag, high_user_refund_flag, new_user_flag",Monitor,1,29,0.0,2,0.0,3,0.0,2,1,29,0.0,3,127
+O000003285,22.929936305732486,High,"high_user_rto_flag, high_user_refund_flag, rto_flag",Monitor,1,59,0.0,0,0.0,7,0.0,0,1,59,0.0,7,128
+O000001680,22.929936305732486,High,"high_user_rto_flag, high_user_refund_flag, rto_flag",Monitor,1,27,0.07862129693691426,0,0.0,3,0.07862129693691426,0,1,27,0.0,3,129
+O000003055,22.29299363057325,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.012638826982041912,0,0.0,9,0.012638826982041912,0,15,77,0.0,9,130
+O000000675,22.29299363057325,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.07298240151024916,0,0.0,1,0.07298240151024916,0,1,77,0.0,1,131
+O000001331,22.29299363057325,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,132
+O000000475,22.29299363057325,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,1,0.0,8,0.0,1,15,77,0.0,8,133
+O000001505,22.29299363057325,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,55,0.0,4,0.0,8,0.0,4,1,55,0.0,8,134
+O000004553,22.29299363057325,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,55,0.0,2,0.0,1,0.0,2,1,55,0.0,1,135
+O000000186,22.29299363057325,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,4,0.0,0,15,77,0.0,4,136
+O000003925,22.29299363057325,High,"payment_fail_flag, order_value_zscore_by_category, late_night_order_flag",Monitor,1,21,0.0,2,0.0,10,0.0,2,1,21,0.0,10,137
+O000000665,22.29299363057325,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.09999999999999999,5,0.757485289027345,3,0.09999999999999999,5,1,24,0.757485289027345,3,138
+O000002618,22.29299363057325,High,"high_refund_ratio, shared_ip_flag, high_user_refund_flag",Monitor,10,66,0.06628486583943154,1,0.8815121914281386,6,0.06628486583943154,1,10,66,0.8815121914281386,6,139
+O000003687,22.29299363057325,High,"high_refund_ratio, pincode_reuse_flag, high_user_refund_flag",Monitor,1,77,0.03178390335998237,0,0.9334415904161842,7,0.03178390335998237,0,1,77,0.9334415904161842,7,140
+O000000832,22.29299363057325,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,1,0.0,0,15,77,0.0,1,141
+O000002833,22.29299363057325,High,"order_value_zscore_by_category, pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,142
+O000000513,22.29299363057325,High,"payment_fail_flag, high_refund_ratio, late_night_order_flag",Monitor,1,26,0.05531340575701928,3,0.9032273930252712,4,0.05531340575701928,3,1,26,0.9032273930252712,4,143
+O000001197,22.29299363057325,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,27,0.025160355331311557,0,0.9539192946714936,8,0.025160355331311557,0,1,27,0.9539192946714936,8,144
+O000002950,22.29299363057325,High,"high_refund_ratio, high_user_rto_flag, high_user_refund_flag",Monitor,1,74,0.0,0,0.8848895158799311,10,0.0,0,1,74,0.8848895158799311,10,145
+O000001400,22.29299363057325,High,"high_refund_ratio, shared_ip_flag, high_user_refund_flag",Monitor,10,66,0.02799245136894751,0,0.9501040349230958,5,0.02799245136894751,0,10,66,0.9501040349230958,5,146
+O000001664,22.29299363057325,High,"payment_fail_flag, order_value_zscore_by_category, late_night_order_flag",Monitor,1,62,0.0,2,0.0,10,0.0,2,1,62,0.0,10,147
+O000002722,22.29299363057325,High,"high_refund_ratio, pincode_reuse_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.8424570561884942,1,0.0,0,1,77,0.8424570561884942,1,148
+O000000344,22.29299363057325,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,22,0.0,2,0.0,1,0.0,2,1,22,0.0,1,149
+O000000507,22.29299363057325,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.0,1,0.0,2,0.0,1,1,77,0.0,2,150
+O000002018,22.29299363057325,High,"order_value_zscore_by_category, high_user_rto_flag, late_night_order_flag",Monitor,1,62,0.0,0,0.0,9,0.0,0,1,62,0.0,9,151
+O000001825,22.29299363057325,High,"payment_fail_flag, pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.025830537895121127,4,0.0,10,0.025830537895121127,4,1,77,0.0,10,152
+O000002301,22.29299363057325,High,"payment_fail_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.0,2,0.0,3,0.0,2,1,24,0.0,3,153
+O000002403,21.019108280254777,High,"high_user_rto_flag, high_user_refund_flag, high_session_burst_flag",Monitor,1,26,0.0,0,0.0,5,0.0,0,1,26,0.0,5,154
+O000002530,21.019108280254777,High,"high_refund_ratio, high_user_refund_flag, high_session_burst_flag",Monitor,1,74,0.0,0,0.9523667638851484,8,0.0,0,1,74,0.9523667638851484,8,155
+O000001154,21.019108280254777,High,"payment_fail_flag, shared_ip_flag, multi_coupon_user_flag",Monitor,10,66,0.06865246201459277,2,0.0,5,0.06865246201459277,2,10,66,0.0,5,156
+O000003000,20.382165605095544,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,26,0.02043931444904193,0,0.0,9,0.02043931444904193,0,1,26,0.0,9,157
+O000000848,20.382165605095544,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,28,0.0,0,0.0,2,0.0,0,1,28,0.0,2,158
+O000001008,20.382165605095544,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,29,0.0,0,0.0,2,0.0,0,1,29,0.0,2,159
+O000000988,20.382165605095544,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,27,0.0,0,0.0,11,0.0,0,1,27,0.0,11,160
+O000001767,20.382165605095544,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,19,0.0,0,0.0,4,0.0,0,1,19,0.0,4,161
+O000004378,20.382165605095544,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,74,0.0,0,0.0,4,0.0,0,1,74,0.0,4,162
+O000004387,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, new_user_flag",Monitor,1,21,0.0,0,0.9693084674182233,1,0.0,0,1,21,0.9693084674182233,1,163
+O000002497,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, new_user_flag",Monitor,1,29,0.0,0,0.9090965563258622,6,0.0,0,1,29,0.9090965563258622,6,164
+O000003744,19.745222929936308,High,"high_user_rto_flag, high_user_refund_flag, rto_flag",Monitor,1,21,0.032756956485659,0,0.0,11,0.032756956485659,0,1,21,0.0,11,165
+O000001128,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, new_user_flag",Monitor,1,36,0.0,1,0.9561121606418884,5,0.0,1,1,36,0.9561121606418884,5,166
+O000001782,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, rto_flag",Monitor,1,74,0.0,0,1.0,9,0.0,0,1,74,1.0,9,167
+O000000180,19.745222929936308,High,"shared_ip_flag, high_user_rto_flag, rto_flag",Monitor,14,62,0.017136913082148077,0,0.0,7,0.017136913082148077,0,14,62,0.0,7,168
+O000000287,19.745222929936308,High,"payment_fail_flag, high_user_refund_flag, new_user_flag",Monitor,1,55,0.07352062713094944,2,0.0,3,0.07352062713094944,2,1,55,0.0,3,169
+O000004074,19.745222929936308,High,"shared_ip_flag, high_user_rto_flag, rto_flag",Monitor,10,66,0.0,0,0.0,7,0.0,0,10,66,0.0,7,170
+O000001968,19.745222929936308,High,"payment_fail_flag, high_user_rto_flag, rto_flag",Monitor,1,59,0.0,3,0.0,2,0.0,3,1,59,0.0,2,171
+O000002794,19.745222929936308,High,"pincode_reuse_flag, high_user_rto_flag, rto_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,172
+O000004247,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, qty_outlier_flag",Monitor,1,25,0.0,0,0.9040563149471543,15,0.0,0,1,25,0.9040563149471543,15,173
+O000004171,19.745222929936308,High,"payment_fail_flag, pincode_reuse_flag, new_user_flag",Monitor,1,77,0.0,3,0.0,1,0.0,3,1,77,0.0,1,174
+O000004575,19.745222929936308,High,"high_refund_ratio, high_user_rto_flag, rto_flag",Monitor,1,18,0.07952172453992706,0,1.0,7,0.07952172453992706,0,1,18,1.0,7,175
+O000002611,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, new_user_flag",Monitor,1,26,0.0,0,0.9267986396325275,3,0.0,0,1,26,0.9267986396325275,3,176
+O000001621,19.745222929936308,High,"high_refund_ratio, high_user_rto_flag, rto_flag",Monitor,1,23,0.0,1,1.0,8,0.0,1,1,23,1.0,8,177
+O000000808,19.745222929936308,High,"payment_fail_flag, high_user_rto_flag, rto_flag",Monitor,1,59,0.0,2,0.0,10,0.0,2,1,59,0.0,10,178
+O000000090,19.745222929936308,High,"shared_ip_flag, high_user_rto_flag, rto_flag",Monitor,14,62,0.0,0,0.0,1,0.0,0,14,62,0.0,1,179
+O000000044,19.745222929936308,High,"payment_fail_flag, high_user_rto_flag, new_user_flag",Monitor,1,59,0.0,4,0.0,2,0.0,4,1,59,0.0,2,180
+O000001543,19.745222929936308,High,"high_user_rto_flag, high_user_refund_flag, rto_flag",Monitor,1,55,0.0,0,0.0,6,0.0,0,1,55,0.0,6,181
+O000003440,19.745222929936308,High,"high_refund_ratio, high_user_refund_flag, new_user_flag",Monitor,1,23,0.0,0,0.9253284062999932,2,0.0,0,1,23,0.9253284062999932,2,182
+O000001459,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,9,0.0,0,15,77,0.0,9,183
+O000000004,19.10828025477707,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,184
+O000001173,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.04287600830079521,0,0.0,4,0.04287600830079521,0,15,77,0.0,4,185
+O000001936,19.10828025477707,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,17,0.0,0,0.0,12,0.0,0,1,17,0.0,12,186
+O000000339,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.04898344653407827,0,0.0,7,0.04898344653407827,0,15,77,0.0,7,187
+O000002076,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,55,0.010622228926028923,1,0.822616028681593,5,0.010622228926028923,1,1,55,0.822616028681593,5,188
+O000003450,19.10828025477707,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.0,8,0.0,0,1,77,0.0,8,189
+O000002921,19.10828025477707,High,"payment_fail_flag, high_refund_ratio",Monitor,1,76,0.0,2,0.8079218590257246,6,0.0,2,1,76,0.8079218590257246,6,190
+O000004393,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,1,0.9949674032758625,7,0.0,1,1,28,0.9949674032758625,7,191
+O000003703,19.10828025477707,High,"payment_fail_flag, high_user_rto_flag, late_night_order_flag",Monitor,1,59,0.0,2,0.0,3,0.0,2,1,59,0.0,3,192
+O000003666,19.10828025477707,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,21,0.0,0,0.0,2,0.0,0,1,21,0.0,2,193
+O000004261,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,62,0.0,1,0.9961778376683258,7,0.0,1,1,62,0.9961778376683258,7,194
+O000003677,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.10945972867122457,1,0.0,5,0.10945972867122457,1,15,77,0.0,5,195
+O000000557,19.10828025477707,High,"payment_fail_flag, high_user_rto_flag, late_night_order_flag",Monitor,1,59,0.0,7,0.0,1,0.0,7,1,59,0.0,1,196
+O000003819,19.10828025477707,High,"payment_fail_flag, order_value_zscore_by_category",Monitor,1,29,0.0,2,0.0,12,0.0,2,1,29,0.0,12,197
+O000003457,19.10828025477707,High,"shared_ip_flag, high_user_refund_flag, late_night_order_flag",Monitor,10,66,0.0,0,0.0,8,0.0,0,10,66,0.0,8,198
+O000000175,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,59,0.0,0,0.8964498623762963,6,0.0,0,1,59,0.8964498623762963,6,199
+O000004507,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,1,0.8783803230055679,6,0.0,1,1,28,0.8783803230055679,6,200
+O000004531,19.10828025477707,High,"payment_fail_flag, order_value_zscore_by_category",Monitor,1,26,0.0,2,0.0,9,0.0,2,1,26,0.0,9,201
+O000001312,19.10828025477707,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,20,0.0,0,0.0,3,0.0,0,1,20,0.0,3,202
+O000003750,19.10828025477707,High,"payment_fail_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.09931966032676168,3,0.7030793405745162,2,0.09931966032676168,3,1,28,0.7030793405745162,2,203
+O000001134,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.18388369723917017,1,0.0,3,0.18388369723917017,1,15,77,0.0,3,204
+O000002753,19.10828025477707,High,"payment_fail_flag, high_user_rto_flag, late_night_order_flag",Monitor,1,28,0.0,5,0.0,3,0.0,5,1,28,0.0,3,205
+O000001431,19.10828025477707,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,206
+O000004335,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,76,0.0,1,0.8416475514798352,6,0.0,1,1,76,0.8416475514798352,6,207
+O000002374,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.9719232669545228,3,0.0,0,1,28,0.9719232669545228,3,208
+O000002891,19.10828025477707,High,"shared_ip_flag, high_user_rto_flag, late_night_order_flag",Monitor,10,66,0.0,0,0.0,5,0.0,0,10,66,0.0,5,209
+O000000148,19.10828025477707,High,"payment_fail_flag, pincode_mismatch_flag, late_night_order_flag",Monitor,1,16,0.0,2,0.0,8,0.0,2,1,16,0.0,8,210
+O000000078,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.9432806010122791,3,0.0,0,1,28,0.9432806010122791,3,211
+O000001855,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.923886074054586,3,0.0,0,1,28,0.923886074054586,3,212
+O000001023,19.10828025477707,High,"payment_fail_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,21,0.0,2,0.0,2,0.0,2,1,21,0.0,2,213
+O000002879,19.10828025477707,High,"shared_ip_flag, high_user_rto_flag, high_user_refund_flag",Monitor,14,74,0.0,0,0.0,6,0.0,0,14,74,0.0,6,214
+O000002357,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,21,0.0,0,0.8032124279488262,2,0.0,0,1,21,0.8032124279488262,2,215
+O000004563,19.10828025477707,High,"payment_fail_flag, order_value_zscore_by_category",Monitor,1,66,0.0,3,0.0,8,0.0,3,1,66,0.0,8,216
+O000000188,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,62,0.05635601976217759,1,0.8373180976648817,4,0.05635601976217759,1,1,62,0.8373180976648817,4,217
+O000001977,19.10828025477707,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,31,0.0,0,0.0,8,0.0,0,1,31,0.0,8,218
+O000003311,19.10828025477707,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,10,0.0,0,1,28,0.0,10,219
+O000001785,19.10828025477707,High,"payment_fail_flag, high_user_rto_flag, late_night_order_flag",Monitor,1,20,0.01255532188706488,2,0.0,9,0.01255532188706488,2,1,20,0.0,9,220
+O000001997,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,22,0.0,0,0.9962857199703026,3,0.0,0,1,22,0.9962857199703026,3,221
+O000000998,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,59,0.0,0,0.9885104869095555,9,0.0,0,1,59,0.9885104869095555,9,222
+O000002673,19.10828025477707,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,223
+O000001200,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,18,0.009675683193943022,0,0.9554246075120754,6,0.009675683193943022,0,1,18,0.9554246075120754,6,224
+O000002562,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.05483574500939885,0,0.739962451294595,3,0.05483574500939885,0,15,77,0.739962451294595,3,225
+O000002488,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,6,0.0,0,15,77,0.0,6,226
+O000002026,19.10828025477707,High,"pincode_reuse_flag, high_user_rto_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,227
+O000004107,19.10828025477707,High,"payment_fail_flag, high_user_rto_flag, late_night_order_flag",Monitor,1,23,0.0,2,0.0,3,0.0,2,1,23,0.0,3,228
+O000001276,19.10828025477707,High,"high_refund_ratio, high_user_refund_flag, late_night_order_flag",Monitor,1,15,0.0,0,0.8878946326763837,5,0.0,0,1,15,0.8878946326763837,5,229
+O000001590,19.10828025477707,High,"device_reuse_flag, shared_ip_flag, pincode_reuse_flag",Monitor,15,77,0.0,0,0.0,7,0.0,0,15,77,0.0,7,230
+O000000072,19.10828025477707,High,"order_value_zscore_by_category, pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,1,0.0,5,0.0,1,1,77,0.0,5,231
+O000004051,18.47133757961784,High,"order_value_zscore_by_category, multi_coupon_user_flag, qty_outlier_flag",Monitor,1,27,0.02377690416148132,0,0.0,27,0.02377690416148132,0,1,27,0.0,27,232
+O000002613,18.471337579617835,High,"high_user_rto_flag, high_session_burst_flag, rto_flag",Monitor,1,17,0.0,0,0.0,3,0.0,0,1,17,0.0,3,233
+O000002532,18.471337579617835,High,"shared_ip_flag, high_session_burst_flag, new_user_flag",Monitor,14,74,0.0,0,0.0,2,0.0,0,14,74,0.0,2,234
+O000001185,17.8343949044586,High,"pincode_reuse_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,235
+O000001659,17.8343949044586,High,"payment_fail_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,63,0.0,5,0.0,2,0.0,5,1,63,0.0,2,236
+O000002622,17.8343949044586,High,"payment_fail_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,63,0.0,5,0.0,2,0.0,5,1,63,0.0,2,237
+O000003373,17.8343949044586,High,"payment_fail_flag, multi_coupon_user_flag, late_night_order_flag",Monitor,1,25,0.04196038939241356,2,0.0,8,0.04196038939241356,2,1,25,0.0,8,238
+O000001535,17.8343949044586,High,"payment_fail_flag, multi_coupon_user_flag, late_night_order_flag",Monitor,1,27,0.0,2,0.0,8,0.0,2,1,27,0.0,8,239
+O000001336,17.8343949044586,High,"high_user_rto_flag, high_user_refund_flag, high_session_burst_flag",Monitor,1,23,0.0,0,0.0,5,0.0,0,1,23,0.0,5,240
+O000000308,17.8343949044586,High,"payment_fail_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,63,0.0,2,0.0,4,0.0,2,1,63,0.0,4,241
+O000004233,17.8343949044586,High,"high_user_refund_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,7,0.0,0,1,74,0.0,7,242
+O000003866,17.197452229299365,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,36,0.0,0,0.0,8,0.0,0,1,36,0.0,8,243
+O000001900,17.197452229299365,High,"high_refund_ratio, new_user_flag, rto_flag",Monitor,1,59,0.0,0,1.0,9,0.0,0,1,59,1.0,9,244
+O000004267,17.197452229299365,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,21,0.0,0,0.0,4,0.0,0,1,21,0.0,4,245
+O000001064,17.197452229299365,High,"high_user_rto_flag, new_user_flag, rto_flag",Monitor,1,25,0.0,0,0.0,5,0.0,0,1,25,0.0,5,246
+O000003056,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,247
+O000004071,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,66,0.0,0,0.0,1,0.0,0,1,66,0.0,1,248
+O000001398,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,63,0.0,3,0.0,1,0.0,3,1,63,0.0,1,249
+O000002258,16.56050955414013,High,"high_refund_ratio, rto_flag, late_night_order_flag",Monitor,1,28,0.10859237138591013,0,1.0,4,0.10859237138591013,0,1,28,1.0,4,250
+O000004504,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,251
+O000002360,16.56050955414013,High,"high_refund_ratio, rto_flag, late_night_order_flag",Monitor,1,20,0.0,1,1.0,6,0.0,1,1,20,1.0,6,252
+O000001194,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,20,0.0,0,0.0,9,0.0,0,1,20,0.0,9,253
+O000000363,16.56050955414013,High,"order_value_zscore_by_category, qty_outlier_flag, late_night_order_flag",Monitor,1,25,0.0,1,0.7897163979037871,19,0.0,1,1,25,0.7897163979037871,19,254
+O000001124,16.56050955414013,High,"high_refund_ratio, new_user_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.9738255629866563,3,0.0,0,1,25,0.9738255629866563,3,255
+O000001513,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,28,0.0,2,0.0,5,0.0,2,1,28,0.0,5,256
+O000000745,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,31,0.0371109152479473,0,0.0,3,0.0371109152479473,0,1,31,0.0,3,257
+O000003937,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.0,1,0.0,0,1,25,0.0,1,258
+O000002217,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,1,0.0,0,1,27,0.0,1,259
+O000004172,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,76,0.09523053725894771,0,0.0,2,0.09523053725894771,0,1,76,0.0,2,260
+O000002302,16.56050955414013,High,"shared_ip_flag, new_user_flag, late_night_order_flag",Monitor,14,62,0.0,0,0.0,3,0.0,0,14,62,0.0,3,261
+O000003808,16.56050955414013,High,"order_value_zscore_by_category, qty_outlier_flag, cod_flag",Monitor,1,15,0.0,0,0.0,21,0.0,0,1,15,0.0,21,262
+O000002487,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,18,0.06725552616239967,2,0.0,2,0.06725552616239967,2,1,18,0.0,2,263
+O000004193,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,20,0.0,0,0.0,6,0.0,0,1,20,0.0,6,264
+O000002830,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,74,0.007911337639078843,0,0.0,6,0.007911337639078843,0,1,74,0.0,6,265
+O000003276,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,6,0.0,0,1,28,0.0,6,266
+O000004322,16.56050955414013,High,"pincode_reuse_flag, high_user_rto_flag, rto_flag",Monitor,1,77,0.10042822595547414,0,0.0,3,0.10042822595547414,0,1,77,0.0,3,267
+O000000829,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,63,0.0,2,0.0,5,0.0,2,1,63,0.0,5,268
+O000000928,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,26,0.0,0,0.0,2,0.0,0,1,26,0.0,2,269
+O000001683,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,17,0.0,2,0.0,7,0.0,2,1,17,0.0,7,270
+O000003011,16.56050955414013,High,"high_user_rto_flag, high_user_refund_flag, new_user_flag",Monitor,1,25,0.0,0,0.0,9,0.0,0,1,25,0.0,9,271
+O000003016,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,5,0.0,0,1,74,0.0,5,272
+O000000726,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,273
+O000002720,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,74,0.02358441895361829,0,0.0,3,0.02358441895361829,0,1,74,0.0,3,274
+O000001347,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,62,0.0,0,0.0,5,0.0,0,1,62,0.0,5,275
+O000004104,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,18,0.0,0,0.0,4,0.0,0,1,18,0.0,4,276
+O000004087,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,36,0.0,0,0.0,7,0.0,0,1,36,0.0,7,277
+O000001769,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,26,0.0,2,0.0,3,0.0,2,1,26,0.0,3,278
+O000004012,16.56050955414013,High,"shared_ip_flag, high_user_rto_flag, rto_flag",Monitor,14,62,0.0,0,0.0,8,0.0,0,14,62,0.0,8,279
+O000000039,16.56050955414013,High,"high_refund_ratio, rto_flag, late_night_order_flag",Monitor,1,18,0.0,0,1.0,3,0.0,0,1,18,1.0,3,280
+O000003931,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,23,0.0,2,0.0,1,0.0,2,1,23,0.0,1,281
+O000001949,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,35,0.0,0,0.0,4,0.0,0,1,35,0.0,4,282
+O000001667,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,18,0.0,0,0.0,10,0.0,0,1,18,0.0,10,283
+O000003901,16.56050955414013,High,"payment_fail_flag, new_user_flag, late_night_order_flag",Monitor,1,59,0.11809163911195086,2,0.0,2,0.11809163911195086,2,1,59,0.0,2,284
+O000000581,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,36,0.0,0,0.0,5,0.0,0,1,36,0.0,5,285
+O000003447,16.56050955414013,High,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,24,0.0,0,0.0,3,0.0,0,1,24,0.0,3,286
+O000000671,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,27,0.0,0,0.8687399424819994,3,0.0,0,1,27,0.8687399424819994,3,287
+O000003193,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,36,0.0,0,0.9419709024508817,9,0.0,0,1,36,0.9419709024508817,9,288
+O000001474,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,55,0.0,0,0.0,5,0.0,0,1,55,0.0,5,289
+O000001133,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,290
+O000002136,15.923566878980893,High,"order_value_zscore_by_category, high_user_refund_flag",Monitor,1,59,0.0,0,0.0,9,0.0,0,1,59,0.0,9,291
+O000000145,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,21,0.2546833768972121,0,0.0,3,0.2546833768972121,0,1,21,0.0,3,292
+O000001801,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,0,0.9812977570860852,6,0.0,0,1,28,0.9812977570860852,6,293
+O000004559,15.923566878980893,High,"order_value_zscore_by_category, pincode_reuse_flag",Monitor,1,77,0.0,0,0.0,10,0.0,0,1,77,0.0,10,294
+O000003760,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,23,0.0,0,0.8667295627655095,6,0.0,0,1,23,0.8667295627655095,6,295
+O000001864,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,23,0.11743866276509332,0,0.9097259954979431,1,0.11743866276509332,0,1,23,0.9097259954979431,1,296
+O000003634,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,19,0.0,0,0.8209107498491385,9,0.0,0,1,19,0.8209107498491385,9,297
+O000003487,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,27,0.0,0,0.8807318580788726,2,0.0,0,1,27,0.8807318580788726,2,298
+O000001143,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,299
+O000001839,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,0,0.8952854789550557,3,0.0,0,1,28,0.8952854789550557,3,300
+O000003031,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,31,0.03891825920183321,1,0.0,4,0.03891825920183321,1,1,31,0.0,4,301
+O000003871,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,302
+O000002657,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,66,0.0,0,0.9742774177479164,1,0.0,0,1,66,0.9742774177479164,1,303
+O000003683,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,1,0.9574573044481192,3,0.0,1,1,28,0.9574573044481192,3,304
+O000001402,15.923566878980893,High,"order_value_zscore_by_category, late_night_order_flag, cod_flag",Monitor,1,21,0.002451358159667375,0,0.0,6,0.002451358159667375,0,1,21,0.0,6,305
+O000000177,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,23,0.08242409256225594,1,0.9014248981012586,1,0.08242409256225594,1,1,23,0.9014248981012586,1,306
+O000003117,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,35,0.0,0,0.8793108025592693,3,0.0,0,1,35,0.8793108025592693,3,307
+O000004417,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,76,0.0,0,0.0,3,0.0,0,1,76,0.0,3,308
+O000001605,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,66,0.0,1,0.8903992598391575,1,0.0,1,1,66,0.8903992598391575,1,309
+O000000563,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,35,0.0,0,0.8360162214188215,4,0.0,0,1,35,0.8360162214188215,4,310
+O000002904,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.0,7,0.0,0,1,25,0.0,7,311
+O000002065,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,25,0.0,1,0.0,6,0.0,1,1,25,0.0,6,312
+O000000385,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,20,0.0,0,0.8889932739699914,3,0.0,0,1,20,0.8889932739699914,3,313
+O000003519,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,17,0.0,0,0.0,3,0.0,0,1,17,0.0,3,314
+O000000992,15.923566878980893,High,"order_value_zscore_by_category, late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,9,0.0,0,1,27,0.0,9,315
+O000002798,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,18,0.0,1,0.9264926342721221,1,0.0,1,1,18,0.9264926342721221,1,316
+O000001848,15.923566878980893,High,"order_value_zscore_by_category, high_user_refund_flag",Monitor,1,74,0.0,0,0.0,11,0.0,0,1,74,0.0,11,317
+O000001919,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,74,0.0,0,0.8445670205327643,10,0.0,0,1,74,0.8445670205327643,10,318
+O000004488,15.923566878980893,High,"payment_fail_flag, high_user_refund_flag",Monitor,1,76,0.0,3,0.0,5,0.0,3,1,76,0.0,5,319
+O000003615,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,76,0.0,0,0.916452618060088,4,0.0,0,1,76,0.916452618060088,4,320
+O000000732,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,27,0.07392197125256673,0,0.9005757513648476,9,0.07392197125256673,0,1,27,0.9005757513648476,9,321
+O000002615,15.923566878980893,High,"payment_fail_flag, high_user_refund_flag",Monitor,1,76,0.0,2,0.0,6,0.0,2,1,76,0.0,6,322
+O000002556,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,1,0.0,5,0.0,1,1,28,0.0,5,323
+O000003240,15.923566878980893,High,"pincode_reuse_flag, high_user_rto_flag, late_night_order_flag",Monitor,1,77,0.03196685676290822,0,0.0,10,0.03196685676290822,0,1,77,0.0,10,324
+O000002185,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,29,0.0,0,0.8108113404572802,5,0.0,0,1,29,0.8108113404572802,5,325
+O000000372,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,62,0.0,0,0.8313539681529378,5,0.0,0,1,62,0.8313539681529378,5,326
+O000000781,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,327
+O000004384,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,66,0.0,0,0.8227816457859326,5,0.0,0,1,66,0.8227816457859326,5,328
+O000002824,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,76,0.0,0,0.0,8,0.0,0,1,76,0.0,8,329
+O000001507,15.923566878980893,High,"shared_ip_flag, high_user_rto_flag, cod_flag",Monitor,14,62,0.0,0,0.0,3,0.0,0,14,62,0.0,3,330
+O000000026,15.923566878980893,High,"high_session_burst_flag, new_user_flag, rto_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,331
+O000000232,15.923566878980893,High,"payment_fail_flag, high_user_rto_flag",Monitor,1,35,0.0,4,0.0,3,0.0,4,1,35,0.0,3,332
+O000000598,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,0,0.8955918146578924,6,0.0,0,1,28,0.8955918146578924,6,333
+O000004058,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,24,0.0,0,0.0,9,0.0,0,1,24,0.0,9,334
+O000000394,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,24,0.009957944281982427,0,0.0,10,0.009957944281982427,0,1,24,0.0,10,335
+O000002912,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,20,0.005685175450199568,0,0.0,10,0.005685175450199568,0,1,20,0.0,10,336
+O000001389,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,20,0.0,1,0.9010425162754141,1,0.0,1,1,20,0.9010425162754141,1,337
+O000003636,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,35,0.011882005741979274,0,0.9241665627015108,5,0.011882005741979274,0,1,35,0.9241665627015108,5,338
+O000003590,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,59,0.0,1,0.9228366006310453,3,0.0,1,1,59,0.9228366006310453,3,339
+O000004249,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,16,0.14187214482308544,0,0.8429388618853949,5,0.14187214482308544,0,1,16,0.8429388618853949,5,340
+O000004031,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,27,0.0,1,0.9943992735977547,8,0.0,1,1,27,0.9943992735977547,8,341
+O000003860,15.923566878980893,High,"payment_fail_flag, high_user_refund_flag",Monitor,1,25,0.0,3,0.0,9,0.0,3,1,25,0.0,9,342
+O000001717,15.923566878980893,High,"payment_fail_flag, high_user_rto_flag",Monitor,1,18,0.0,2,0.0,10,0.0,2,1,18,0.0,10,343
+O000000597,15.923566878980893,High,"payment_fail_flag, high_user_rto_flag",Monitor,1,25,0.0,2,0.0,9,0.0,2,1,25,0.0,9,344
+O000003096,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,25,0.0,0,0.0,2,0.0,0,1,25,0.0,2,345
+O000000912,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,63,0.0,0,0.0,4,0.0,0,1,63,0.0,4,346
+O000004626,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,18,0.0,0,0.885650799077002,4,0.0,0,1,18,0.885650799077002,4,347
+O000000292,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,74,0.08450613768077976,0,0.9707461881984151,9,0.08450613768077976,0,1,74,0.9707461881984151,9,348
+O000000098,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,20,0.03750427783169018,0,0.8220584582263807,7,0.03750427783169018,0,1,20,0.8220584582263807,7,349
+O000001226,15.923566878980893,High,"order_value_zscore_by_category, late_night_order_flag, cod_flag",Monitor,1,63,0.004620741120668344,0,0.0,9,0.004620741120668344,0,1,63,0.0,9,350
+O000001237,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,63,0.0,0,0.8666481212458401,1,0.0,0,1,63,0.8666481212458401,1,351
+O000001580,15.923566878980893,High,"shared_ip_flag, high_user_refund_flag, cod_flag",Monitor,10,66,0.0,0,0.0,4,0.0,0,10,66,0.0,4,352
+O000003047,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,25,0.0,0,0.9223397326551499,1,0.0,0,1,25,0.9223397326551499,1,353
+O000000031,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,74,0.0,1,0.8166415222634212,9,0.0,1,1,74,0.8166415222634212,9,354
+O000002132,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,59,0.0,0,0.0,6,0.0,0,1,59,0.0,6,355
+O000002114,15.923566878980893,High,"pincode_reuse_flag, high_user_rto_flag, cod_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,356
+O000004117,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,74,0.0,1,0.908373856705462,6,0.0,1,1,74,0.908373856705462,6,357
+O000000889,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,20,0.012556220477186603,0,0.0,9,0.012556220477186603,0,1,20,0.0,9,358
+O000004034,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,0,0.8843859783524674,2,0.0,0,1,28,0.8843859783524674,2,359
+O000004235,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,27,0.0,0,0.8952229845626072,7,0.0,0,1,27,0.8952229845626072,7,360
+O000004357,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,20,0.0,0,0.964007363379095,4,0.0,0,1,20,0.964007363379095,4,361
+O000002408,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,16,0.0,0,0.9143994139588215,4,0.0,0,1,16,0.9143994139588215,4,362
+O000002583,15.923566878980893,High,"order_value_zscore_by_category, late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,1,0.0,0,1,18,0.0,1,363
+O000000353,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,21,0.0,0,0.0,3,0.0,0,1,21,0.0,3,364
+O000001887,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,76,0.0,1,0.8898154719659334,2,0.0,1,1,76,0.8898154719659334,2,365
+O000000990,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,18,0.051962628477598916,0,0.8378161209344136,7,0.051962628477598916,0,1,18,0.8378161209344136,7,366
+O000004086,15.923566878980893,High,"payment_fail_flag, pincode_reuse_flag",Monitor,1,77,0.0,2,0.0,2,0.0,2,1,77,0.0,2,367
+O000002664,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,25,0.0,1,0.9599954728939526,5,0.0,1,1,25,0.9599954728939526,5,368
+O000003042,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,19,0.024065380826629786,0,0.9630611110928452,5,0.024065380826629786,0,1,19,0.9630611110928452,5,369
+O000000364,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,27,0.0,0,0.9343056958158459,7,0.0,0,1,27,0.9343056958158459,7,370
+O000000334,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,59,0.196158433243362,1,0.8027291894424489,4,0.196158433243362,1,1,59,0.8027291894424489,4,371
+O000004369,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,55,0.010262962763405353,1,0.9081480022086786,10,0.010262962763405353,1,1,55,0.9081480022086786,10,372
+O000002736,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,24,0.0,1,0.8677801452562603,1,0.0,1,1,24,0.8677801452562603,1,373
+O000001916,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,31,0.08135990366987406,0,0.9914681813350967,2,0.08135990366987406,0,1,31,0.9914681813350967,2,374
+O000002526,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,20,0.0,0,0.0,3,0.0,0,1,20,0.0,3,375
+O000000413,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.0,0,0.901699294418824,7,0.0,0,1,28,0.901699294418824,7,376
+O000002091,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,36,0.050283599501186695,0,0.9651051152808957,7,0.050283599501186695,0,1,36,0.9651051152808957,7,377
+O000002140,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,18,0.0,0,0.9462869751085984,2,0.0,0,1,18,0.9462869751085984,2,378
+O000001579,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,22,0.0,0,0.9356208669635618,5,0.0,0,1,22,0.9356208669635618,5,379
+O000002523,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,17,0.0,0,0.0,5,0.0,0,1,17,0.0,5,380
+O000000847,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, late_night_order_flag",Monitor,1,66,0.03326901324106727,0,0.0,3,0.03326901324106727,0,1,66,0.0,3,381
+O000000450,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,17,0.0,0,0.0,9,0.0,0,1,17,0.0,9,382
+O000001762,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,28,0.12838585598701763,0,0.9084492312587088,5,0.12838585598701763,0,1,28,0.9084492312587088,5,383
+O000000839,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,21,0.0,0,0.9480113073320328,5,0.0,0,1,21,0.9480113073320328,5,384
+O000001232,15.923566878980893,High,"high_refund_ratio, high_user_rto_flag",Monitor,1,21,0.0,0,0.8396030243164001,4,0.0,0,1,21,0.8396030243164001,4,385
+O000004035,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,31,0.0,0,0.9789209775107132,3,0.0,0,1,31,0.9789209775107132,3,386
+O000001533,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,31,0.0,0,0.897975771412179,9,0.0,0,1,31,0.897975771412179,9,387
+O000002939,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,59,0.0,0,0.0,3,0.0,0,1,59,0.0,3,388
+O000001374,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,26,0.0,1,0.9102133459967241,5,0.0,1,1,26,0.9102133459967241,5,389
+O000000816,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,74,0.0,0,0.0,5,0.0,0,1,74,0.0,5,390
+O000004401,15.923566878980893,High,"high_user_rto_flag, high_user_refund_flag, cod_flag",Monitor,1,63,0.016112627264579408,0,0.0,8,0.016112627264579408,0,1,63,0.0,8,391
+O000000401,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,35,0.0,0,0.8188706577689358,3,0.0,0,1,35,0.8188706577689358,3,392
+O000002228,15.923566878980893,High,"order_value_zscore_by_category, late_night_order_flag, cod_flag",Monitor,1,19,0.11573772673744029,0,0.0,7,0.11573772673744029,0,1,19,0.0,7,393
+O000000845,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,74,0.0,0,0.8250561825500703,1,0.0,0,1,74,0.8250561825500703,1,394
+O000002882,15.923566878980893,High,"high_refund_ratio, high_user_refund_flag",Monitor,1,76,0.0,0,0.8288788772861383,3,0.0,0,1,76,0.8288788772861383,3,395
+O000002727,15.286624203821658,Medium,"multi_coupon_user_flag, rto_flag, late_night_order_flag",Monitor,1,55,0.1878752808735449,0,0.0,6,0.1878752808735449,0,1,55,0.0,6,396
+O000000140,15.286624203821656,Medium,"high_user_rto_flag, high_session_burst_flag, rto_flag",Monitor,1,25,0.0,0,0.0,7,0.0,0,1,25,0.0,7,397
+O000003389,14.649681528662422,Medium,"pincode_reuse_flag, high_session_burst_flag, cod_flag",Monitor,1,77,0.0,0,0.0,9,0.0,0,1,77,0.0,9,398
+O000004197,14.649681528662422,Medium,"pincode_reuse_flag, high_session_burst_flag, cod_flag",Monitor,1,77,0.02495902559964059,0,0.0,5,0.02495902559964059,0,1,77,0.0,5,399
+O000003886,14.649681528662422,Medium,"payment_fail_flag, high_session_burst_flag",Monitor,1,63,0.0,3,0.0,3,0.0,3,1,63,0.0,3,400
+O000000202,14.649681528662422,Medium,"payment_fail_flag, high_session_burst_flag",Monitor,1,18,0.019102105529581997,2,0.0,8,0.019102105529581997,2,1,18,0.0,8,401
+O000001043,14.649681528662422,Medium,"high_user_rto_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,17,0.0,0,0.0,6,0.0,0,1,17,0.0,6,402
+O000004176,14.649681528662422,Medium,"order_value_zscore_by_category, high_session_burst_flag",Monitor,1,28,0.0,0,0.7975387620978133,9,0.0,0,1,28,0.7975387620978133,9,403
+O000001740,14.649681528662422,Medium,"payment_fail_flag, high_session_burst_flag",Monitor,1,21,0.038413078885098796,2,0.0,3,0.038413078885098796,2,1,21,0.0,3,404
+O000000739,14.649681528662422,Medium,"shared_ip_flag, multi_coupon_user_flag, cod_flag",Monitor,10,66,0.05435231606089199,0,0.0,9,0.05435231606089199,0,10,66,0.0,9,405
+O000003463,14.649681528662422,Medium,"pincode_reuse_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,406
+O000002231,14.649681528662422,Medium,"payment_fail_flag, high_session_burst_flag",Monitor,1,23,0.03338935324822758,2,0.0,7,0.03338935324822758,2,1,23,0.0,7,407
+O000000672,14.649681528662422,Medium,"order_value_zscore_by_category, high_session_burst_flag",Monitor,1,55,0.0,0,0.0,9,0.0,0,1,55,0.0,9,408
+O000000267,14.649681528662422,Medium,"pincode_reuse_flag, high_session_burst_flag, late_night_order_flag",Monitor,1,77,0.0,1,0.0,5,0.0,1,1,77,0.0,5,409
+O000000978,14.012738853503187,Medium,"new_user_flag, rto_flag, late_night_order_flag",Monitor,1,28,0.013064935998144778,0,0.0,2,0.013064935998144778,0,1,28,0.0,2,410
+O000004546,13.37579617834395,Medium,"order_value_zscore_by_category, qty_outlier_flag",Monitor,1,24,0.0,0,0.0,27,0.0,0,1,24,0.0,27,411
+O000001638,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,66,0.0,0,0.0,6,0.0,0,1,66,0.0,6,412
+O000000077,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,35,0.028055816110958885,0,0.0,10,0.028055816110958885,0,1,35,0.0,10,413
+O000001885,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,29,0.050650042647335906,0,0.0,7,0.050650042647335906,0,1,29,0.0,7,414
+O000003994,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,23,0.0,0,0.0,1,0.0,0,1,23,0.0,1,415
+O000003250,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,7,0.0,0,1,55,0.0,7,416
+O000002700,13.37579617834395,Medium,"payment_fail_flag, qty_outlier_flag",Monitor,1,17,0.0,2,0.0,14,0.0,2,1,17,0.0,14,417
+O000002386,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.045430921375430235,0,0.0,7,0.045430921375430235,0,1,55,0.0,7,418
+O000001035,13.37579617834395,Medium,"high_refund_ratio, rto_flag",Monitor,1,21,0.0,0,1.0,7,0.0,0,1,21,1.0,7,419
+O000000592,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,62,0.0,0,0.0,11,0.0,0,1,62,0.0,11,420
+O000000303,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,76,0.0,0,0.0,4,0.0,0,1,76,0.0,4,421
+O000003504,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,28,0.0,0,0.0,5,0.0,0,1,28,0.0,5,422
+O000002654,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,2,0.0,0,1,55,0.0,2,423
+O000002059,13.37579617834395,Medium,"pincode_reuse_flag, new_user_flag, cod_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,424
+O000001842,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,20,0.0,1,0.0,4,0.0,1,1,20,0.0,4,425
+O000001368,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,23,0.09999960076812213,2,0.0,3,0.09999960076812213,2,1,23,0.0,3,426
+O000001644,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,66,0.0,0,0.0,6,0.0,0,1,66,0.0,6,427
+O000003782,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,28,0.0,0,0.0,9,0.0,0,1,28,0.0,9,428
+O000000747,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,429
+O000000837,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,20,0.0,0,0.0,4,0.0,0,1,20,0.0,4,430
+O000001417,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,19,0.0,0,0.0,9,0.0,0,1,19,0.0,9,431
+O000004157,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,21,0.0,0,0.0,3,0.0,0,1,21,0.0,3,432
+O000000297,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,21,0.012234271620404809,0,0.0,7,0.012234271620404809,0,1,21,0.0,7,433
+O000000094,13.37579617834395,Medium,"high_user_rto_flag, new_user_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,434
+O000002267,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,21,0.07319422526840322,0,0.0,9,0.07319422526840322,0,1,21,0.0,9,435
+O000003342,13.37579617834395,Medium,"pincode_reuse_flag, new_user_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,436
+O000001111,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,437
+O000000414,13.37579617834395,Medium,"high_refund_ratio, rto_flag",Monitor,1,24,0.0,0,1.0,9,0.0,0,1,24,1.0,9,438
+O000000788,13.37579617834395,Medium,"shared_ip_flag, new_user_flag, cod_flag",Monitor,14,74,0.24506200068617362,0,0.0,3,0.24506200068617362,0,14,74,0.0,3,439
+O000000963,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,28,0.0,0,0.0,6,0.0,0,1,28,0.0,6,440
+O000004495,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,21,0.0,2,0.0,2,0.0,2,1,21,0.0,2,441
+O000001089,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,442
+O000002764,13.37579617834395,Medium,"pincode_reuse_flag, new_user_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,443
+O000002165,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,19,0.0,0,0.0,2,0.0,0,1,19,0.0,2,444
+O000003858,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,445
+O000002468,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,21,0.10383407315110453,0,0.0,1,0.10383407315110453,0,1,21,0.0,1,446
+O000003633,13.37579617834395,Medium,"order_value_zscore_by_category, qty_outlier_flag",Monitor,1,74,0.0,1,0.0,28,0.0,1,1,74,0.0,28,447
+O000000529,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,29,0.008975643469490105,0,0.0,5,0.008975643469490105,0,1,29,0.0,5,448
+O000002351,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,16,0.049856972809253455,0,0.0,9,0.049856972809253455,0,1,16,0.0,9,449
+O000000965,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,16,0.0,0,0.0,7,0.0,0,1,16,0.0,7,450
+O000004304,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,35,0.0,0,0.0,7,0.0,0,1,35,0.0,7,451
+O000000207,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,8,0.0,0,1,25,0.0,8,452
+O000002693,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,35,0.0,0,0.0,3,0.0,0,1,35,0.0,3,453
+O000003936,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,62,0.0,2,0.0,8,0.0,2,1,62,0.0,8,454
+O000003935,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,74,0.024589735629604814,0,0.0,4,0.024589735629604814,0,1,74,0.0,4,455
+O000001872,13.37579617834395,Medium,"order_value_zscore_by_category, qty_outlier_flag",Monitor,1,20,0.0,0,0.0,27,0.0,0,1,20,0.0,27,456
+O000003353,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,29,0.0,0,0.0,7,0.0,0,1,29,0.0,7,457
+O000003064,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,22,0.05945472879130914,0,0.0,4,0.05945472879130914,0,1,22,0.0,4,458
+O000002459,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,4,0.0,0,1,25,0.0,4,459
+O000004032,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,18,0.0,0,0.0,6,0.0,0,1,18,0.0,6,460
+O000004132,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,63,0.0,0,0.0,6,0.0,0,1,63,0.0,6,461
+O000003137,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,74,0.0,1,0.0,7,0.0,1,1,74,0.0,7,462
+O000003464,13.37579617834395,Medium,"high_refund_ratio, rto_flag",Monitor,1,36,0.0,0,1.0,7,0.0,0,1,36,1.0,7,463
+O000003030,13.37579617834395,Medium,"high_refund_ratio, rto_flag",Monitor,1,17,0.0,0,1.0,7,0.0,0,1,17,1.0,7,464
+O000003375,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,465
+O000004347,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,63,0.0,2,0.0,4,0.0,2,1,63,0.0,4,466
+O000003171,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,7,0.0,0,1,55,0.0,7,467
+O000000195,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,2,0.0,0,1,26,0.0,2,468
+O000003885,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,8,0.0,0,1,25,0.0,8,469
+O000004443,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,59,0.0,2,0.0,7,0.0,2,1,59,0.0,7,470
+O000001414,13.37579617834395,Medium,"pincode_reuse_flag, new_user_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,471
+O000000050,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,23,0.0,0,0.0,8,0.0,0,1,23,0.0,8,472
+O000002711,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,19,0.0,0,0.0,6,0.0,0,1,19,0.0,6,473
+O000003933,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,62,0.0,0,0.0,5,0.0,0,1,62,0.0,5,474
+O000002355,13.37579617834395,Medium,"order_value_zscore_by_category, qty_outlier_flag",Monitor,1,25,0.023160661338788132,0,0.0,26,0.023160661338788132,0,1,25,0.0,26,475
+O000001011,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,21,0.0,1,0.0,4,0.0,1,1,21,0.0,4,476
+O000002097,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,25,0.051917036575552265,0,0.0,2,0.051917036575552265,0,1,25,0.0,2,477
+O000002866,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,478
+O000002682,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,2,0.0,0,1,26,0.0,2,479
+O000001138,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.004569336250600678,0,0.0,10,0.004569336250600678,0,1,55,0.0,10,480
+O000002634,13.37579617834395,Medium,"order_value_zscore_by_category, qty_outlier_flag",Monitor,1,18,0.0,1,0.0,23,0.0,1,1,18,0.0,23,481
+O000001450,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,2,0.0,0,1,26,0.0,2,482
+O000002218,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,76,0.0,0,0.0,2,0.0,0,1,76,0.0,2,483
+O000002957,13.37579617834395,Medium,"high_user_rto_flag, new_user_flag, cod_flag",Monitor,1,26,0.0,0,0.0,2,0.0,0,1,26,0.0,2,484
+O000001798,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,76,0.0,0,0.0,2,0.0,0,1,76,0.0,2,485
+O000003301,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,14,0.0,0,0.0,3,0.0,0,1,14,0.0,3,486
+O000001026,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,487
+O000003591,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,28,0.0,0,0.0,4,0.0,0,1,28,0.0,4,488
+O000000607,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,489
+O000000964,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,18,0.0,2,0.0,2,0.0,2,1,18,0.0,2,490
+O000000378,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,491
+O000003986,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,29,0.0,0,0.0,5,0.0,0,1,29,0.0,5,492
+O000000872,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,74,0.0,0,0.0,4,0.0,0,1,74,0.0,4,493
+O000000565,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,494
+O000000916,13.37579617834395,Medium,"high_user_rto_flag, new_user_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,2,0.0,0,1,74,0.0,2,495
+O000004156,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,20,0.0,0,0.0,3,0.0,0,1,20,0.0,3,496
+O000000552,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,31,0.0,0,0.0,4,0.0,0,1,31,0.0,4,497
+O000003966,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,498
+O000001925,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,6,0.0,0,1,55,0.0,6,499
+O000001002,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, late_night_order_flag",Monitor,1,24,0.12747947580439548,0,0.0,6,0.12747947580439548,0,1,24,0.0,6,500
+O000004534,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,4,0.0,0,1,26,0.0,4,501
+O000001070,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,20,0.01647789181852074,0,0.0,9,0.01647789181852074,0,1,20,0.0,9,502
+O000000551,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,31,0.0,0,0.0,2,0.0,0,1,31,0.0,2,503
+O000001808,13.37579617834395,Medium,"high_user_refund_flag, new_user_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,504
+O000002602,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,63,0.0,0,0.0,1,0.0,0,1,63,0.0,1,505
+O000002079,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,8,0.0,0,1,55,0.0,8,506
+O000000922,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,63,0.0,0,0.0,1,0.0,0,1,63,0.0,1,507
+O000000568,13.37579617834395,Medium,"payment_fail_flag, new_user_flag",Monitor,1,63,0.01727516715451739,2,0.0,7,0.01727516715451739,2,1,63,0.0,7,508
+O000002043,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,22,0.0,0,0.0,5,0.0,0,1,22,0.0,5,509
+O000000777,13.37579617834395,Medium,"high_user_refund_flag, new_user_flag, late_night_order_flag",Monitor,1,28,0.0,1,0.0,9,0.0,1,1,28,0.0,9,510
+O000001208,13.37579617834395,Medium,"pincode_mismatch_flag, new_user_flag, cod_flag",Monitor,1,16,0.0,0,0.0,8,0.0,0,1,16,0.0,8,511
+O000004026,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,63,0.0,0,0.0,2,0.0,0,1,63,0.0,2,512
+O000000691,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,31,0.1164229062067962,0,0.0,3,0.1164229062067962,0,1,31,0.0,3,513
+O000002855,13.37579617834395,Medium,"high_user_rto_flag, rto_flag, cod_flag",Monitor,1,35,0.0,0,0.0,7,0.0,0,1,35,0.0,7,514
+O000002889,13.37579617834395,Medium,"shared_ip_flag, rto_flag, cod_flag",Monitor,14,74,0.08807953582084622,0,0.0,1,0.08807953582084622,0,14,74,0.0,1,515
+O000000697,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,27,0.0,0,0.9140939975753476,2,0.0,0,1,27,0.9140939975753476,2,516
+O000004514,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,16,0.0,2,0.0,4,0.0,2,1,16,0.0,4,517
+O000001007,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,76,0.0,2,0.0,2,0.0,2,1,76,0.0,2,518
+O000002093,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,27,0.02590740692764061,0,0.0,4,0.02590740692764061,0,1,27,0.0,4,519
+O000002585,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,5,0.0,2,0.0,5,1,18,0.0,2,520
+O000000217,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,2,0.0,4,0.0,2,1,18,0.0,4,521
+O000003592,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,6,0.0,0,1,66,0.0,6,522
+O000002986,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,28,0.0,2,0.0,4,0.0,2,1,28,0.0,4,523
+O000000528,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,28,0.23730872916429357,2,0.0,4,0.23730872916429357,2,1,28,0.0,4,524
+O000004297,12.738853503184714,Medium,"pincode_mismatch_flag, late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,8,0.0,0,1,16,0.0,8,525
+O000002399,12.738853503184714,Medium,"pincode_mismatch_flag, late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,526
+O000001342,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,27,0.0760308837449772,2,0.0,8,0.0760308837449772,2,1,27,0.0,8,527
+O000002857,12.738853503184714,Medium,"shared_ip_flag, late_night_order_flag, cod_flag",Monitor,14,74,0.0,0,0.0,1,0.0,0,14,74,0.0,1,528
+O000004049,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,76,0.0,4,0.0,4,0.0,4,1,76,0.0,4,529
+O000001469,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,22,0.0,2,0.0,3,0.0,2,1,22,0.0,3,530
+O000002568,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,22,0.0,1,0.877200106428703,4,0.0,1,1,22,0.877200106428703,4,531
+O000001135,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.038692153618167774,1,0.0,10,0.038692153618167774,1,1,21,0.0,10,532
+O000002252,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,24,0.0,2,0.0,2,0.0,2,1,24,0.0,2,533
+O000002335,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,534
+O000001658,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,18,0.0,0,0.8494175323917358,5,0.0,0,1,18,0.8494175323917358,5,535
+O000004241,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,36,0.0,0,0.0,4,0.0,0,1,36,0.0,4,536
+O000002592,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,20,0.0065442056730410135,0,0.0,8,0.0065442056730410135,0,1,20,0.0,8,537
+O000001987,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,29,0.0,2,0.0,2,0.0,2,1,29,0.0,2,538
+O000002016,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,29,0.0,2,0.0,3,0.0,2,1,29,0.0,3,539
+O000004278,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,29,0.0,0,0.9312830569917394,3,0.0,0,1,29,0.9312830569917394,3,540
+O000000612,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,4,0.0,1,0.0,4,1,18,0.0,1,541
+O000004309,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,21,0.256250920901747,2,0.0,2,0.256250920901747,2,1,21,0.0,2,542
+O000002973,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,28,0.0,0,0.0,11,0.0,0,1,28,0.0,11,543
+O000002467,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,2,0.0,3,0.0,2,1,18,0.0,3,544
+O000002445,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,28,0.0,5,0.0,1,0.0,5,1,28,0.0,1,545
+O000000284,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,59,0.0,0,0.0,5,0.0,0,1,59,0.0,5,546
+O000000379,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.035835871707579285,1,0.0,7,0.035835871707579285,1,1,28,0.0,7,547
+O000001102,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,55,0.0,2,0.0,1,0.0,2,1,55,0.0,1,548
+O000001761,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.0,0,0.0,2,0.0,0,1,25,0.0,2,549
+O000001255,12.738853503184714,Medium,"high_user_rto_flag, late_night_order_flag, cod_flag",Monitor,1,35,0.0,0,0.0,2,0.0,0,1,35,0.0,2,550
+O000003462,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,28,0.0,2,0.0,1,0.0,2,1,28,0.0,1,551
+O000000591,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.06950043090267159,4,0.0,3,0.06950043090267159,4,1,18,0.0,3,552
+O000003622,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,27,0.0,0,0.8895559087041395,7,0.0,0,1,27,0.8895559087041395,7,553
+O000004554,12.738853503184714,Medium,"shared_ip_flag, late_night_order_flag, cod_flag",Monitor,14,74,0.0,0,0.0,8,0.0,0,14,74,0.0,8,554
+O000001408,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,59,0.0,0,0.0,9,0.0,0,1,59,0.0,9,555
+O000000498,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,23,0.0,0,0.0,5,0.0,0,1,23,0.0,5,556
+O000000362,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,22,0.0,0,0.0,1,0.0,0,1,22,0.0,1,557
+O000002166,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,19,0.004553552624838491,0,0.0,10,0.004553552624838491,0,1,19,0.0,10,558
+O000003840,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,63,0.04437492373059984,0,0.0,3,0.04437492373059984,0,1,63,0.0,3,559
+O000003542,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,66,0.04082695820380981,2,0.0,6,0.04082695820380981,2,1,66,0.0,6,560
+O000000760,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,25,0.0,0,0.0,5,0.0,0,1,25,0.0,5,561
+O000003946,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,27,0.0,0,0.0,10,0.0,0,1,27,0.0,10,562
+O000003108,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,66,0.0,0,0.0,9,0.0,0,1,66,0.0,9,563
+O000001768,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,27,0.0,2,0.0,4,0.0,2,1,27,0.0,4,564
+O000004541,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,27,0.166616681662168,3,0.0,5,0.166616681662168,3,1,27,0.0,5,565
+O000004419,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,29,0.04452452262290995,2,0.0,4,0.04452452262290995,2,1,29,0.0,4,566
+O000002237,12.738853503184714,Medium,"shared_ip_flag, high_user_rto_flag",Monitor,14,62,0.0,0,0.0,1,0.0,0,14,62,0.0,1,567
+O000002494,12.738853503184714,Medium,"shared_ip_flag, high_user_refund_flag",Monitor,11,76,0.0,1,0.0,2,0.0,1,11,76,0.0,2,568
+O000002145,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,63,0.011276065329763833,2,0.0,8,0.011276065329763833,2,1,63,0.0,8,569
+O000000975,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,1,0.0,0,1,55,0.0,1,570
+O000004526,12.738853503184714,Medium,"pincode_reuse_flag, late_night_order_flag, cod_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,571
+O000000034,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,24,0.09655753090806564,2,0.0,8,0.09655753090806564,2,1,24,0.0,8,572
+O000003230,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,24,0.0,2,0.0,5,0.0,2,1,24,0.0,5,573
+O000003909,12.738853503184714,Medium,"pincode_reuse_flag, late_night_order_flag, cod_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,574
+O000004315,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,66,0.03468548932554066,2,0.0,7,0.03468548932554066,2,1,66,0.0,7,575
+O000002001,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,16,0.0,2,0.7612779293063004,9,0.0,2,1,16,0.7612779293063004,9,576
+O000002643,12.738853503184714,Medium,"pincode_reuse_flag, late_night_order_flag, cod_flag",Monitor,1,77,0.012496927838573016,0,0.0,7,0.012496927838573016,0,1,77,0.0,7,577
+O000001065,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,29,0.0576196183276482,2,0.0,2,0.0576196183276482,2,1,29,0.0,2,578
+O000002074,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,28,0.0,0,0.0,2,0.0,0,1,28,0.0,2,579
+O000004533,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,59,0.0,6,0.0,3,0.0,6,1,59,0.0,3,580
+O000004602,12.738853503184714,Medium,"pincode_mismatch_flag, late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,581
+O000001020,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.0,4,0.0,1,0.0,4,1,25,0.0,1,582
+O000002850,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,31,0.0,1,0.0,6,0.0,1,1,31,0.0,6,583
+O000000784,12.738853503184714,Medium,"shared_ip_flag, late_night_order_flag, cod_flag",Monitor,14,74,0.0,0,0.0,7,0.0,0,14,74,0.0,7,584
+O000002311,12.738853503184714,Medium,"order_value_zscore_by_category, late_night_order_flag",Monitor,1,35,0.0,0,0.0,7,0.0,0,1,35,0.0,7,585
+O000003906,12.738853503184714,Medium,"pincode_reuse_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,586
+O000001572,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,29,0.0,2,0.0,2,0.0,2,1,29,0.0,2,587
+O000004454,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,62,0.0,3,0.0,3,0.0,3,1,62,0.0,3,588
+O000000279,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,62,0.0,2,0.0,2,0.0,2,1,62,0.0,2,589
+O000002667,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,27,0.0,4,0.0,6,0.0,4,1,27,0.0,6,590
+O000002272,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,16,0.0,8,0.0,3,0.0,8,1,16,0.0,3,591
+O000002019,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,66,0.0,2,0.0,2,0.0,2,1,66,0.0,2,592
+O000000290,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,62,0.0,0,0.0,10,0.0,0,1,62,0.0,10,593
+O000001996,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,74,0.0,4,0.0,1,0.0,4,1,74,0.0,1,594
+O000000943,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,595
+O000003186,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,23,0.0,4,0.0,6,0.0,4,1,23,0.0,6,596
+O000001294,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,17,0.033034154011832836,0,0.0,8,0.033034154011832836,0,1,17,0.0,8,597
+O000001862,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,28,0.0,2,0.0,6,0.0,2,1,28,0.0,6,598
+O000004173,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,74,0.0,2,0.7842769289507953,9,0.0,2,1,74,0.7842769289507953,9,599
+O000001923,12.738853503184714,Medium,"high_user_rto_flag, late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,5,0.0,0,1,18,0.0,5,600
+O000003002,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,35,0.08338308524086038,2,0.0,5,0.08338308524086038,2,1,35,0.0,5,601
+O000004513,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,31,0.0,2,0.0,8,0.0,2,1,31,0.0,8,602
+O000003150,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.0,2,0.0,3,0.0,2,1,25,0.0,3,603
+O000003212,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,27,0.0,2,0.0,7,0.0,2,1,27,0.0,7,604
+O000000749,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,27,0.1228148173620851,0,0.8298848836655773,7,0.1228148173620851,0,1,27,0.8298848836655773,7,605
+O000000223,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,63,0.0,2,0.0,5,0.0,2,1,63,0.0,5,606
+O000001726,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,26,0.0,3,0.0,10,0.0,3,1,26,0.0,10,607
+O000003987,12.738853503184714,Medium,"high_user_rto_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,8,0.0,0,1,21,0.0,8,608
+O000000613,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.0,3,0.0,1,0.0,3,1,25,0.0,1,609
+O000001519,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,24,0.020429009193054137,0,0.0,6,0.020429009193054137,0,1,24,0.0,6,610
+O000002358,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,27,0.0,2,0.0,5,0.0,2,1,27,0.0,5,611
+O000004181,12.738853503184714,Medium,"pincode_reuse_flag, late_night_order_flag, cod_flag",Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,612
+O000002627,12.738853503184714,Medium,"order_value_zscore_by_category, late_night_order_flag",Monitor,1,24,0.0,0,0.0,11,0.0,0,1,24,0.0,11,613
+O000002254,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,20,0.0,2,0.0,4,0.0,2,1,20,0.0,4,614
+O000003420,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,21,0.007690459024273011,0,0.0,8,0.007690459024273011,0,1,21,0.0,8,615
+O000003335,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,21,0.006793653640515177,0,0.0,9,0.006793653640515177,0,1,21,0.0,9,616
+O000002046,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,66,0.0,0,0.0,4,0.0,0,1,66,0.0,4,617
+O000001711,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,31,0.0,0,0.0,6,0.0,0,1,31,0.0,6,618
+O000003077,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,36,0.0,0,0.0,5,0.0,0,1,36,0.0,5,619
+O000000579,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,26,0.0,2,0.0,2,0.0,2,1,26,0.0,2,620
+O000003523,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,2,0.0,7,0.0,2,1,18,0.0,7,621
+O000001207,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,74,0.0,0,0.0,4,0.0,0,1,74,0.0,4,622
+O000003038,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,63,0.05323207409904715,2,0.0,5,0.05323207409904715,2,1,63,0.0,5,623
+O000002531,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,63,0.0,2,0.0,3,0.0,2,1,63,0.0,3,624
+O000003210,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,20,0.0,0,0.0,1,0.0,0,1,20,0.0,1,625
+O000001115,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,626
+O000000134,12.738853503184714,Medium,"pincode_reuse_flag, late_night_order_flag, cod_flag",Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,627
+O000002853,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,4,0.0,3,0.0,4,1,18,0.0,3,628
+O000003546,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.0,5,0.0,3,0.0,5,1,25,0.0,3,629
+O000003857,12.738853503184714,Medium,"pincode_reuse_flag, high_user_rto_flag",Monitor,1,77,0.007076685917218107,0,0.0,9,0.007076685917218107,0,1,77,0.0,9,630
+O000002911,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.0,3,0.0,3,0.0,3,1,25,0.0,3,631
+O000002377,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,31,0.0,0,0.94255841533891,1,0.0,0,1,31,0.94255841533891,1,632
+O000004274,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,23,0.0,2,0.0,3,0.0,2,1,23,0.0,3,633
+O000003252,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,28,0.0761591421434229,0,0.0,6,0.0761591421434229,0,1,28,0.0,6,634
+O000001774,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,76,0.0,2,0.0,7,0.0,2,1,76,0.0,7,635
+O000002300,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,21,0.0,2,0.0,6,0.0,2,1,21,0.0,6,636
+O000001964,12.738853503184714,Medium,"shared_ip_flag, late_night_order_flag, cod_flag",Monitor,11,76,0.09908877958295516,0,0.0,4,0.09908877958295516,0,11,76,0.0,4,637
+O000001114,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,18,0.0,0,0.0,8,0.0,0,1,18,0.0,8,638
+O000000578,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,63,0.0,0,0.0,6,0.0,0,1,63,0.0,6,639
+O000002536,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.034611357717034844,2,0.7174573582267476,3,0.034611357717034844,2,1,25,0.7174573582267476,3,640
+O000000684,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,23,0.01728588549829446,0,0.0,2,0.01728588549829446,0,1,23,0.0,2,641
+O000003628,12.738853503184714,Medium,"high_user_refund_flag, late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,6,0.0,0,1,18,0.0,6,642
+O000002552,12.738853503184714,Medium,"order_value_zscore_by_category, cod_flag",Monitor,1,18,0.0,0,0.0,10,0.0,0,1,18,0.0,10,643
+O000001686,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,31,0.0,3,0.0,4,0.0,3,1,31,0.0,4,644
+O000001356,12.738853503184714,Medium,"order_value_zscore_by_category, late_night_order_flag",Monitor,1,62,0.0018853277665888811,1,0.0,11,0.0018853277665888811,1,1,62,0.0,11,645
+O000004037,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.048874959525424144,3,0.0,3,0.048874959525424144,3,1,25,0.0,3,646
+O000000894,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,66,0.0,2,0.0,1,0.0,2,1,66,0.0,1,647
+O000002822,12.738853503184714,Medium,"shared_ip_flag, late_night_order_flag, cod_flag",Monitor,14,62,0.0,0,0.0,2,0.0,0,14,62,0.0,2,648
+O000002305,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,20,0.0,0,0.0,3,0.0,0,1,20,0.0,3,649
+O000001113,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,62,0.0,0,0.0,4,0.0,0,1,62,0.0,4,650
+O000004227,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,31,0.0,1,0.8128284417717856,11,0.0,1,1,31,0.8128284417717856,11,651
+O000001281,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.016458060746702214,2,0.0,7,0.016458060746702214,2,1,18,0.0,7,652
+O000004474,12.738853503184714,Medium,"pincode_reuse_flag, high_user_refund_flag",Monitor,1,77,0.0,0,0.7943602350559376,7,0.0,0,1,77,0.7943602350559376,7,653
+O000000714,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,35,0.0,0,0.0,2,0.0,0,1,35,0.0,2,654
+O000001584,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,25,0.0,3,0.0,2,0.0,3,1,25,0.0,2,655
+O000001171,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,62,0.07823654820349327,0,0.0,4,0.07823654820349327,0,1,62,0.0,4,656
+O000003478,12.738853503184714,Medium,"pincode_reuse_flag, late_night_order_flag, cod_flag",Monitor,1,77,0.0,0,0.0,8,0.0,0,1,77,0.0,8,657
+O000002924,12.738853503184714,Medium,"high_user_rto_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,1,0.0,0,1,21,0.0,1,658
+O000004194,12.738853503184714,Medium,"order_value_zscore_by_category, late_night_order_flag",Monitor,1,22,0.0,1,0.0,4,0.0,1,1,22,0.0,4,659
+O000004516,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,19,0.022641646138240833,2,0.0,9,0.022641646138240833,2,1,19,0.0,9,660
+O000001391,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,63,0.0,2,0.0,1,0.0,2,1,63,0.0,1,661
+O000004404,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,2,0.0,3,0.0,2,1,18,0.0,3,662
+O000000516,12.738853503184714,Medium,"high_user_rto_flag, high_user_refund_flag",Monitor,1,18,0.0,0,0.0,6,0.0,0,1,18,0.0,6,663
+O000003160,12.738853503184714,Medium,"high_refund_ratio, late_night_order_flag",Monitor,1,26,0.0,0,0.9764218344837661,5,0.0,0,1,26,0.9764218344837661,5,664
+O000001636,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,21,0.027946856258139523,2,0.0,4,0.027946856258139523,2,1,21,0.0,4,665
+O000002988,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,74,0.0911867961519172,4,0.0,2,0.0911867961519172,4,1,74,0.0,2,666
+O000004248,12.738853503184714,Medium,"order_value_zscore_by_category, late_night_order_flag",Monitor,1,28,0.011206867568445944,1,0.0,5,0.011206867568445944,1,1,28,0.0,5,667
+O000000472,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,23,0.0,5,0.0,10,0.0,5,1,23,0.0,10,668
+O000002157,12.738853503184714,Medium,"payment_fail_flag, late_night_order_flag",Monitor,1,18,0.0,2,0.0,1,0.0,2,1,18,0.0,1,669
+O000002690,12.101910828025478,Medium,"multi_coupon_user_flag, qty_outlier_flag, late_night_order_flag",Monitor,1,55,0.0792080462701723,0,0.0,30,0.0792080462701723,0,1,55,0.0,30,670
+O000000875,12.101910828025478,Medium,"high_session_burst_flag, new_user_flag, late_night_order_flag",Monitor,1,29,0.0,0,0.0,6,0.0,0,1,29,0.0,6,671
+O000002681,11.464968152866243,Medium,"shared_ip_flag, multi_coupon_user_flag",Monitor,10,66,0.0,0,0.0,9,0.0,0,10,66,0.0,9,672
+O000002014,11.464968152866243,Medium,"pincode_mismatch_flag, high_session_burst_flag",Monitor,1,16,0.0,0,0.0,4,0.0,0,1,16,0.0,4,673
+O000000668,11.464968152866243,Medium,"high_user_rto_flag, high_session_burst_flag",Monitor,1,25,0.0,0,0.0,8,0.0,0,1,25,0.0,8,674
+O000002666,11.464968152866243,Medium,"pincode_reuse_flag, high_session_burst_flag",Monitor,1,77,0.06352806272760914,0,0.0,5,0.06352806272760914,0,1,77,0.0,5,675
+O000000935,11.464968152866243,Medium,"pincode_reuse_flag, high_session_burst_flag",Monitor,1,77,0.02888553816646158,1,0.0,5,0.02888553816646158,1,1,77,0.0,5,676
+O000002820,11.464968152866243,Medium,"shared_ip_flag, high_session_burst_flag",Monitor,14,74,0.0,1,0.0,7,0.0,1,14,74,0.0,7,677
+O000001246,11.464968152866243,Medium,"high_session_burst_flag, late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,1,0.0,0,1,27,0.0,1,678
+O000003359,11.464968152866243,Medium,"pincode_reuse_flag, high_session_burst_flag",Monitor,1,77,0.0,0,0.0,9,0.0,0,1,77,0.0,9,679
+O000003322,11.464968152866243,Medium,"high_session_burst_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,1,0.0,0,1,21,0.0,1,680
+O000001697,11.464968152866243,Medium,"high_user_rto_flag, high_session_burst_flag",Monitor,1,17,0.0,1,0.0,8,0.0,1,1,17,0.0,8,681
+O000003505,11.464968152866243,Medium,"shared_ip_flag, multi_coupon_user_flag",Monitor,10,66,0.09024472564700957,0,0.0,7,0.09024472564700957,0,10,66,0.0,7,682
+O000000735,11.464968152866243,Medium,"pincode_reuse_flag, high_session_burst_flag",Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,683
+O000001175,11.464968152866243,Medium,"multi_coupon_user_flag, late_night_order_flag, cod_flag",Monitor,1,55,0.14100951532209394,0,0.0,4,0.14100951532209394,0,1,55,0.0,4,684
+O000004499,11.464968152866243,Medium,"pincode_reuse_flag, high_session_burst_flag",Monitor,1,77,0.0,0,0.0,8,0.0,0,1,77,0.0,8,685
+O000004041,10.191082802547772,Medium,"high_user_rto_flag, qty_outlier_flag",Monitor,1,23,0.0,1,0.0,16,0.0,1,1,23,0.0,16,686
+O000001383,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,27,0.0,0,0.0,11,0.0,0,1,27,0.0,11,687
+O000004329,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,23,0.0,0,0.0,5,0.0,0,1,23,0.0,5,688
+O000001335,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,20,0.0,0,0.0,3,0.0,0,1,20,0.0,3,689
+O000001170,10.191082802547772,Medium,"high_user_rto_flag, new_user_flag",Monitor,1,76,0.0,0,0.0,4,0.0,0,1,76,0.0,4,690
+O000004473,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,66,0.0,0,0.0,1,0.0,0,1,66,0.0,1,691
+O000001989,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,76,0.0,0,0.0,5,0.0,0,1,76,0.0,5,692
+O000001549,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,18,0.14075823646820693,0,0.0,5,0.14075823646820693,0,1,18,0.0,5,693
+O000001416,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,29,0.0,0,0.0,1,0.0,0,1,29,0.0,1,694
+O000003651,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,695
+O000003123,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,23,0.025599759703588916,0,0.0,8,0.025599759703588916,0,1,23,0.0,8,696
+O000003952,10.191082802547772,Medium,"qty_outlier_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,20,0.0,0,1,21,0.0,20,697
+O000003729,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,18,0.0,0,0.0,8,0.0,0,1,18,0.0,8,698
+O000001105,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,23,0.13432735576600177,0,0.0,1,0.13432735576600177,0,1,23,0.0,1,699
+O000000531,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,17,0.0,0,0.0,5,0.0,0,1,17,0.0,5,700
+O000004377,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,21,0.0,0,0.0,2,0.0,0,1,21,0.0,2,701
+O000002216,10.191082802547772,Medium,"rto_flag, late_night_order_flag, cod_flag",Monitor,1,36,0.0,0,0.0,1,0.0,0,1,36,0.0,1,702
+O000003453,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,31,0.0,0,0.0,2,0.0,0,1,31,0.0,2,703
+O000003731,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,9,0.0,0,1,21,0.0,9,704
+O000004356,10.191082802547772,Medium,"shared_ip_flag, new_user_flag",Monitor,11,76,0.06938902959442111,0,0.0,2,0.06938902959442111,0,11,76,0.0,2,705
+O000001068,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,62,0.05975809921438019,0,0.0,5,0.05975809921438019,0,1,62,0.0,5,706
+O000003205,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,26,0.0,0,0.0,5,0.0,0,1,26,0.0,5,707
+O000001467,10.191082802547772,Medium,"pincode_reuse_flag, new_user_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,708
+O000000131,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,63,0.0,0,0.0,5,0.0,0,1,63,0.0,5,709
+O000004185,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,74,0.0,0,0.0,3,0.0,0,1,74,0.0,3,710
+O000001766,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,3,0.0,0,1,29,0.0,3,711
+O000002633,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,7,0.0,0,1,62,0.0,7,712
+O000001722,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,18,0.0,0,0.0,12,0.0,0,1,18,0.0,12,713
+O000003146,10.191082802547772,Medium,"rto_flag, late_night_order_flag, cod_flag",Monitor,1,29,0.1242580757394391,0,0.0,4,0.1242580757394391,0,1,29,0.0,4,714
+O000000476,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,25,0.022766009437269776,0,0.0,6,0.022766009437269776,0,1,25,0.0,6,715
+O000003424,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,7,0.0,0,1,21,0.0,7,716
+O000003010,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,59,0.0,0,0.0,6,0.0,0,1,59,0.0,6,717
+O000002744,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,28,0.03367683707146225,0,0.0,4,0.03367683707146225,0,1,28,0.0,4,718
+O000003184,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,29,0.0,1,0.0,6,0.0,1,1,29,0.0,6,719
+O000001091,10.191082802547772,Medium,"shared_ip_flag, new_user_flag",Monitor,11,76,0.0,0,0.0,1,0.0,0,11,76,0.0,1,720
+O000001263,10.191082802547772,Medium,"qty_outlier_flag, late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,21,0.0,0,1,27,0.0,21,721
+O000001708,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,59,0.0,0,0.0,7,0.0,0,1,59,0.0,7,722
+O000003198,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,25,0.0,0,0.0,8,0.0,0,1,25,0.0,8,723
+O000003148,10.191082802547772,Medium,"pincode_reuse_flag, new_user_flag",Monitor,1,77,0.0,1,0.0,10,0.0,1,1,77,0.0,10,724
+O000003778,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,63,0.0,0,0.0,10,0.0,0,1,63,0.0,10,725
+O000001210,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,17,0.0,0,0.0,2,0.0,0,1,17,0.0,2,726
+O000000081,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,18,0.0,0,0.0,7,0.0,0,1,18,0.0,7,727
+O000002508,10.191082802547772,Medium,"qty_outlier_flag, late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,16,0.0,0,1,27,0.0,16,728
+O000000538,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,3,0.0,0,1,55,0.0,3,729
+O000003705,10.191082802547772,Medium,"rto_flag, late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,7,0.0,0,1,27,0.0,7,730
+O000000937,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,19,0.0,0,0.0,2,0.0,0,1,19,0.0,2,731
+O000002102,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,28,0.0,1,0.0,9,0.0,1,1,28,0.0,9,732
+O000003170,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,23,0.02203338792717231,0,0.0,7,0.02203338792717231,0,1,23,0.0,7,733
+O000000887,10.191082802547772,Medium,"high_user_rto_flag, qty_outlier_flag",Monitor,1,21,0.10247518563379879,1,0.0,25,0.10247518563379879,1,1,21,0.0,25,734
+O000000025,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,59,0.0,1,0.0,6,0.0,1,1,59,0.0,6,735
+O000004308,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,4,0.0,0,1,62,0.0,4,736
+O000001396,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,24,0.0,0,0.0,7,0.0,0,1,24,0.0,7,737
+O000000092,10.191082802547772,Medium,"pincode_mismatch_flag, rto_flag",Monitor,1,16,0.0,0,0.0,7,0.0,0,1,16,0.0,7,738
+O000000126,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,28,0.0234505443653032,0,0.0,5,0.0234505443653032,0,1,28,0.0,5,739
+O000004542,10.191082802547772,Medium,"pincode_reuse_flag, new_user_flag",Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,740
+O000000193,10.191082802547772,Medium,"new_user_flag, late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,7,0.0,0,1,21,0.0,7,741
+O000000527,10.191082802547772,Medium,"shared_ip_flag, new_user_flag",Monitor,14,74,0.0885068539707715,0,0.0,5,0.0885068539707715,0,14,74,0.0,5,742
+O000004439,10.191082802547772,Medium,"high_user_rto_flag, rto_flag",Monitor,1,76,0.0,0,0.0,1,0.0,0,1,76,0.0,1,743
+O000002042,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,31,0.0,0,0.0,6,0.0,0,1,31,0.0,6,744
+O000000594,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,1,0.0,2,1,27,0.0,1,745
+O000002594,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,59,0.0,1,0.0,2,0.0,1,1,59,0.0,2,746
+O000004081,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,747
+O000002432,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,748
+O000002003,9.554140127388536,Medium,payment_fail_flag,Monitor,1,20,0.0,2,0.0,1,0.0,2,1,20,0.0,1,749
+O000002732,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,63,0.030182811251186183,0,0.0,9,0.030182811251186183,0,1,63,0.0,9,750
+O000004537,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,751
+O000000190,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,752
+O000004512,9.554140127388536,Medium,payment_fail_flag,Monitor,1,76,0.0,2,0.0,4,0.0,2,1,76,0.0,4,753
+O000003254,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,1,0.0,5,0.0,1,1,77,0.0,5,754
+O000000987,9.554140127388536,Medium,payment_fail_flag,Monitor,1,59,0.0,5,0.0,2,0.0,5,1,59,0.0,2,755
+O000000716,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,31,0.0,0,0.0,7,0.0,0,1,31,0.0,7,756
+O000004479,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.013306896964696802,1,0.0,9,0.013306896964696802,1,1,28,0.0,9,757
+O000001319,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,3,0.0,2,1,27,0.0,3,758
+O000001573,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,22,0.0,1,0.0,6,0.0,1,1,22,0.0,6,759
+O000003044,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,74,0.0,0,0.0,3,0.0,0,14,74,0.0,3,760
+O000000754,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.03585077473524203,0,0.0,5,0.03585077473524203,0,1,77,0.0,5,761
+O000002873,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,74,0.0,0,0.0,6,0.0,0,14,74,0.0,6,762
+O000002786,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,74,0.0,1,0.0,3,0.0,1,1,74,0.0,3,763
+O000003283,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,29,0.0,0,0.0,3,0.0,0,1,29,0.0,3,764
+O000002872,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,27,0.0,1,0.0,9,0.0,1,1,27,0.0,9,765
+O000003573,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.047367548492527764,0,0.0,3,0.047367548492527764,0,1,28,0.0,3,766
+O000003717,9.554140127388536,Medium,"pincode_mismatch_flag, late_night_order_flag",Monitor,1,16,0.0,0,0.0,6,0.0,0,1,16,0.0,6,767
+O000004376,9.554140127388536,Medium,high_refund_ratio,Monitor,1,27,0.0,0,0.9800497935337443,10,0.0,0,1,27,0.9800497935337443,10,768
+O000001895,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,74,0.0693643623247466,0,0.0,8,0.0693643623247466,0,14,74,0.0,8,769
+O000000652,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,770
+O000000110,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,771
+O000002354,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,63,0.07335555191494668,0,0.0,8,0.07335555191494668,0,1,63,0.0,8,772
+O000003839,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,3,0.0,0,1,55,0.0,3,773
+O000001406,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,9,0.0,0,1,77,0.0,9,774
+O000000234,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,59,0.0,0,0.0,6,0.0,0,1,59,0.0,6,775
+O000002232,9.554140127388536,Medium,payment_fail_flag,Monitor,1,36,0.0,3,0.0,2,0.0,3,1,36,0.0,2,776
+O000004367,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,777
+O000003514,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,5,0.0,0,1,25,0.0,5,778
+O000004463,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,779
+O000002783,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,18,0.0,0,0.0,1,0.0,0,1,18,0.0,1,780
+O000001025,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,12,0.0,2,1,27,0.0,12,781
+O000003664,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.0,2,0.0,1,0.0,2,1,18,0.0,1,782
+O000001352,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,3,0.0,3,0.0,3,1,27,0.0,3,783
+O000000751,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,76,0.0,0,0.0,1,0.0,0,1,76,0.0,1,784
+O000001288,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,4,0.0,8,0.0,4,1,27,0.0,8,785
+O000003749,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,28,0.05427310225052464,0,0.0,5,0.05427310225052464,0,1,28,0.0,5,786
+O000001707,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.0,4,0.0,1,0.0,4,1,18,0.0,1,787
+O000000022,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,36,0.0,0,0.0,7,0.0,0,1,36,0.0,7,788
+O000002864,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,6,0.0,2,1,29,0.0,6,789
+O000001001,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,36,0.0,0,0.0,6,0.0,0,1,36,0.0,6,790
+O000002210,9.554140127388536,Medium,payment_fail_flag,Monitor,1,59,0.0,5,0.0,6,0.0,5,1,59,0.0,6,791
+O000001419,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,17,0.0,1,0.0,6,0.0,1,1,17,0.0,6,792
+O000004162,9.554140127388536,Medium,payment_fail_flag,Monitor,1,59,0.0,4,0.0,5,0.0,4,1,59,0.0,5,793
+O000002461,9.554140127388536,Medium,payment_fail_flag,Monitor,1,24,0.04007473938896041,5,0.0,3,0.04007473938896041,5,1,24,0.0,3,794
+O000002630,9.554140127388536,Medium,payment_fail_flag,Monitor,1,20,0.0,2,0.0,3,0.0,2,1,20,0.0,3,795
+O000004169,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.024023543072210767,0,0.0,6,0.024023543072210767,0,1,77,0.0,6,796
+O000003745,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,797
+O000002828,9.554140127388536,Medium,payment_fail_flag,Monitor,1,35,0.0,2,0.0,9,0.0,2,1,35,0.0,9,798
+O000004085,9.554140127388536,Medium,payment_fail_flag,Monitor,1,76,0.0,2,0.0,7,0.0,2,1,76,0.0,7,799
+O000002933,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,3,0.0,8,0.0,3,1,27,0.0,8,800
+O000003140,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.010706824396034728,2,0.0,10,0.010706824396034728,2,1,27,0.0,10,801
+O000001181,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,9,0.0,0,1,21,0.0,9,802
+O000000960,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,3,0.0,2,1,29,0.0,3,803
+O000000810,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,76,0.00870995733209652,0,0.0,3,0.00870995733209652,0,1,76,0.0,3,804
+O000002922,9.554140127388536,Medium,payment_fail_flag,Monitor,1,23,0.0,2,0.0,3,0.0,2,1,23,0.0,3,805
+O000000824,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,23,0.022617239855376323,0,0.0,7,0.022617239855376323,0,1,23,0.0,7,806
+O000002420,9.554140127388536,Medium,payment_fail_flag,Monitor,1,76,0.05374621895349663,3,0.0,3,0.05374621895349663,3,1,76,0.0,3,807
+O000003513,9.554140127388536,Medium,payment_fail_flag,Monitor,1,66,0.0,2,0.0,4,0.0,2,1,66,0.0,4,808
+O000003818,9.554140127388536,Medium,payment_fail_flag,Monitor,1,62,0.03552435727556599,2,0.0,7,0.03552435727556599,2,1,62,0.0,7,809
+O000000718,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,11,76,0.0,0,0.0,10,0.0,0,11,76,0.0,10,810
+O000001229,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,62,0.0,0,0.0,6,0.0,0,1,62,0.0,6,811
+O000002993,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,3,0.0,2,0.0,3,1,21,0.0,2,812
+O000001108,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,62,0.0,0,0.0,8,0.0,0,1,62,0.0,8,813
+O000004569,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,3,0.0,0,1,74,0.0,3,814
+O000001446,9.554140127388536,Medium,payment_fail_flag,Monitor,1,28,0.0,3,0.0,3,0.0,3,1,28,0.0,3,815
+O000003267,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,29,0.1132464355684405,0,0.0,4,0.1132464355684405,0,1,29,0.0,4,816
+O000002320,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,3,0.0,0,1,74,0.0,3,817
+O000004143,9.554140127388536,Medium,payment_fail_flag,Monitor,1,28,0.0,5,0.0,2,0.0,5,1,28,0.0,2,818
+O000000243,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,819
+O000000240,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.0,0,0.0,7,0.0,0,1,16,0.0,7,820
+O000004596,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,29,0.07910065716825974,1,0.0,5,0.07910065716825974,1,1,29,0.0,5,821
+O000001428,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,25,0.0,0,0.0,8,0.0,0,1,25,0.0,8,822
+O000001737,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.0,3,0.0,1,0.0,3,1,18,0.0,1,823
+O000003079,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,3,0.0,2,1,29,0.0,3,824
+O000004168,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,825
+O000004340,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,27,0.020401459928472483,0,0.0,6,0.020401459928472483,0,1,27,0.0,6,826
+O000001354,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,7,0.0,11,0.0,7,1,27,0.0,11,827
+O000000566,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.0,2,0.0,2,0.0,2,1,18,0.0,2,828
+O000000734,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,3,0.0,1,0.0,3,1,27,0.0,1,829
+O000002371,9.554140127388536,Medium,payment_fail_flag,Monitor,1,63,0.0,4,0.0,3,0.0,4,1,63,0.0,3,830
+O000002749,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,19,0.0,0,0.0,5,0.0,0,1,19,0.0,5,831
+O000004053,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,28,0.0,0,0.0,5,0.0,0,1,28,0.0,5,832
+O000001778,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,7,0.0,0,1,28,0.0,7,833
+O000001462,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,834
+O000000017,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,10,0.0,0,1,77,0.0,10,835
+O000000700,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,66,0.0,1,0.0,6,0.0,1,1,66,0.0,6,836
+O000001341,9.554140127388536,Medium,"shared_ip_flag, late_night_order_flag",Monitor,11,76,0.026353238813050125,0,0.0,5,0.026353238813050125,0,11,76,0.0,5,837
+O000000846,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,66,0.0,0,0.0,6,0.0,0,1,66,0.0,6,838
+O000002182,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,839
+O000000752,9.554140127388536,Medium,payment_fail_flag,Monitor,1,17,0.0,2,0.0,7,0.0,2,1,17,0.0,7,840
+O000002067,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,21,0.0,0,0.0,8,0.0,0,1,21,0.0,8,841
+O000000813,9.554140127388536,Medium,high_refund_ratio,Monitor,1,27,0.0,1,0.8396059845739243,1,0.0,1,1,27,0.8396059845739243,1,842
+O000004174,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,20,0.0,0,0.0,10,0.0,0,1,20,0.0,10,843
+O000004138,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,20,0.0,0,0.0,11,0.0,0,1,20,0.0,11,844
+O000001851,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.0,2,0.0,9,0.0,2,1,74,0.0,9,845
+O000001701,9.554140127388536,Medium,"pincode_mismatch_flag, late_night_order_flag",Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,846
+O000003884,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.0,2,0.0,2,0.0,2,1,74,0.0,2,847
+O000004518,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,2,0.7869831967717024,7,0.0,2,1,21,0.7869831967717024,7,848
+O000004502,9.554140127388536,Medium,payment_fail_flag,Monitor,1,25,0.0,3,0.0,1,0.0,3,1,25,0.0,1,849
+O000002398,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,850
+O000003624,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,851
+O000002454,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,59,0.0,0,0.0,1,0.0,0,1,59,0.0,1,852
+O000002737,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,18,0.02498351088281734,0,0.0,4,0.02498351088281734,0,1,18,0.0,4,853
+O000000549,9.554140127388536,Medium,payment_fail_flag,Monitor,1,23,0.0,2,0.0,7,0.0,2,1,23,0.0,7,854
+O000002224,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,26,0.0,1,0.0,5,0.0,1,1,26,0.0,5,855
+O000002725,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,856
+O000003648,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,18,0.003324415588517136,0,0.0,7,0.003324415588517136,0,1,18,0.0,7,857
+O000003451,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,858
+O000003037,9.554140127388536,Medium,high_refund_ratio,Monitor,1,27,0.0,0,0.9690769337922316,6,0.0,0,1,27,0.9690769337922316,6,859
+O000001168,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,25,0.0,1,0.0,10,0.0,1,1,25,0.0,10,860
+O000002589,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,25,0.0,1,0.0,1,0.0,1,1,25,0.0,1,861
+O000002349,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,31,0.0,0,0.0,7,0.0,0,1,31,0.0,7,862
+O000004480,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,863
+O000003114,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,864
+O000003572,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,74,0.16533243392489277,0,0.0,2,0.16533243392489277,0,14,74,0.0,2,865
+O000001643,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,35,0.0,0,0.0,5,0.0,0,1,35,0.0,5,866
+O000002948,9.554140127388536,Medium,payment_fail_flag,Monitor,1,36,0.0,2,0.0,6,0.0,2,1,36,0.0,6,867
+O000002590,9.554140127388536,Medium,payment_fail_flag,Monitor,1,36,0.0,2,0.0,1,0.0,2,1,36,0.0,1,868
+O000003083,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,24,0.0,1,0.0,6,0.0,1,1,24,0.0,6,869
+O000001110,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,29,0.0,1,0.0,5,0.0,1,1,29,0.0,5,870
+O000002058,9.554140127388536,Medium,"shared_ip_flag, late_night_order_flag",Monitor,10,66,0.0,0,0.0,6,0.0,0,10,66,0.0,6,871
+O000000939,9.554140127388536,Medium,payment_fail_flag,Monitor,1,26,0.0,2,0.0,3,0.0,2,1,26,0.0,3,872
+O000004594,9.554140127388536,Medium,"shared_ip_flag, late_night_order_flag",Monitor,10,66,0.0816980114704008,0,0.0,6,0.0816980114704008,0,10,66,0.0,6,873
+O000004052,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,18,0.0038930861223645634,0,0.0,5,0.0038930861223645634,0,1,18,0.0,5,874
+O000000429,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.03389126833835348,5,0.0,1,0.03389126833835348,5,1,18,0.0,1,875
+O000001669,9.554140127388536,Medium,high_refund_ratio,Monitor,1,27,0.0,1,0.8042650717940664,4,0.0,1,1,27,0.8042650717940664,4,876
+O000004038,9.554140127388536,Medium,high_refund_ratio,Monitor,1,18,0.0,1,0.9617868754701897,5,0.0,1,1,18,0.9617868754701897,5,877
+O000001974,9.554140127388536,Medium,payment_fail_flag,Monitor,1,55,0.0,2,0.0,6,0.0,2,1,55,0.0,6,878
+O000004517,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,3,0.0,5,0.0,3,1,21,0.0,5,879
+O000002747,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,74,0.0,0,0.0,2,0.0,0,14,74,0.0,2,880
+O000000130,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.0,7,0.0,8,0.0,7,1,18,0.0,8,881
+O000000587,9.554140127388536,Medium,high_refund_ratio,Monitor,1,28,0.0,0,0.9498384652771823,3,0.0,0,1,28,0.9498384652771823,3,882
+O000003926,9.554140127388536,Medium,payment_fail_flag,Monitor,1,31,0.0,6,0.0,6,0.0,6,1,31,0.0,6,883
+O000002888,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,884
+O000002774,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,2,0.0,2,1,29,0.0,2,885
+O000004010,9.554140127388536,Medium,"shared_ip_flag, late_night_order_flag",Monitor,14,74,0.0,1,0.0,2,0.0,1,14,74,0.0,2,886
+O000001466,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,74,0.018997489798347977,0,0.0,7,0.018997489798347977,0,1,74,0.0,7,887
+O000000821,9.554140127388536,Medium,payment_fail_flag,Monitor,1,15,0.0,2,0.0,3,0.0,2,1,15,0.0,3,888
+O000003325,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,36,0.0,0,0.0,8,0.0,0,1,36,0.0,8,889
+O000001594,9.554140127388536,Medium,payment_fail_flag,Monitor,1,25,0.0,2,0.0,1,0.0,2,1,25,0.0,1,890
+O000002011,9.554140127388536,Medium,payment_fail_flag,Monitor,1,25,0.0,3,0.0,2,0.0,3,1,25,0.0,2,891
+O000002637,9.554140127388536,Medium,payment_fail_flag,Monitor,1,66,0.0,3,0.0,1,0.0,3,1,66,0.0,1,892
+O000003774,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,893
+O000000421,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,894
+O000003025,9.554140127388536,Medium,payment_fail_flag,Monitor,1,66,0.0,5,0.0,3,0.0,5,1,66,0.0,3,895
+O000003471,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,62,0.0,0,0.0,5,0.0,0,1,62,0.0,5,896
+O000000709,9.554140127388536,Medium,payment_fail_flag,Monitor,1,62,0.0,2,0.0,4,0.0,2,1,62,0.0,4,897
+O000004219,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,898
+O000001870,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,6,0.0,0,1,26,0.0,6,899
+O000003281,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,36,0.0,1,0.0,8,0.0,1,1,36,0.0,8,900
+O000003175,9.554140127388536,Medium,payment_fail_flag,Monitor,1,66,0.0,3,0.0,1,0.0,3,1,66,0.0,1,901
+O000002616,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,27,0.0,0,0.0,1,0.0,0,1,27,0.0,1,902
+O000000667,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,27,0.0,0,0.0,5,0.0,0,1,27,0.0,5,903
+O000000052,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,59,0.009305542846596574,0,0.0,9,0.009305542846596574,0,1,59,0.0,9,904
+O000002501,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.006910343817246283,0,0.0,6,0.006910343817246283,0,1,77,0.0,6,905
+O000003941,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,62,0.023184687286869933,0,0.0,5,0.023184687286869933,0,14,62,0.0,5,906
+O000000595,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,5,0.0,2,1,29,0.0,5,907
+O000002369,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,59,0.0,0,0.0,2,0.0,0,1,59,0.0,2,908
+O000004492,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,11,76,0.0,0,0.0,1,0.0,0,11,76,0.0,1,909
+O000003534,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,27,0.0,0,0.0,8,0.0,0,1,27,0.0,8,910
+O000000979,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,9,0.0,0,1,77,0.0,9,911
+O000001652,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,5,0.0,0,1,55,0.0,5,912
+O000002733,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.0,3,0.0,1,0.0,3,1,74,0.0,1,913
+O000004615,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,4,0.0,2,0.0,4,1,29,0.0,2,914
+O000003258,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.0,2,0.0,5,0.0,2,1,74,0.0,5,915
+O000003107,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,1,0.0,6,0.0,1,1,77,0.0,6,916
+O000000509,9.554140127388536,Medium,high_refund_ratio,Monitor,1,28,0.0,0,0.831905385052221,2,0.0,0,1,28,0.831905385052221,2,917
+O000003340,9.554140127388536,Medium,payment_fail_flag,Monitor,1,26,0.0,2,0.0,6,0.0,2,1,26,0.0,6,918
+O000002787,9.554140127388536,Medium,payment_fail_flag,Monitor,1,26,0.0,2,0.0,7,0.0,2,1,26,0.0,7,919
+O000001757,9.554140127388536,Medium,high_refund_ratio,Monitor,1,28,0.0,0,0.9425253850264781,4,0.0,0,1,28,0.9425253850264781,4,920
+O000002656,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,1,0.0,6,0.0,1,1,77,0.0,6,921
+O000004577,9.554140127388536,Medium,high_refund_ratio,Monitor,1,74,0.0,0,0.843600567119933,2,0.0,0,1,74,0.843600567119933,2,922
+O000001003,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,4,0.0,0,1,27,0.0,4,923
+O000003757,9.554140127388536,Medium,payment_fail_flag,Monitor,1,26,0.03753368648361905,2,0.0,4,0.03753368648361905,2,1,26,0.0,4,924
+O000001810,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,74,0.0,0,0.0,4,0.0,0,14,74,0.0,4,925
+O000002086,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,3,0.0,2,1,27,0.0,3,926
+O000001198,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,5,0.0,0,1,26,0.0,5,927
+O000003204,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,29,0.0,0,0.0,4,0.0,0,1,29,0.0,4,928
+O000001796,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,20,0.24999382731290587,0,0.0,2,0.24999382731290587,0,1,20,0.0,2,929
+O000003531,9.554140127388536,Medium,payment_fail_flag,Monitor,1,28,0.0,2,0.0,4,0.0,2,1,28,0.0,4,930
+O000001637,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.052285941356088175,0,0.0,4,0.052285941356088175,0,1,16,0.0,4,931
+O000002676,9.554140127388536,Medium,payment_fail_flag,Monitor,1,23,0.0,2,0.0,2,0.0,2,1,23,0.0,2,932
+O000002107,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.0,3,0.0,5,0.0,3,1,74,0.0,5,933
+O000001159,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.0,2,0.0,3,0.0,2,1,74,0.0,3,934
+O000001662,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,16,0.0,0,0.0,9,0.0,0,1,16,0.0,9,935
+O000004220,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,14,62,0.18173887758069207,0,0.0,1,0.18173887758069207,0,14,62,0.0,1,936
+O000004099,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.0,0,0.0,4,0.0,0,1,16,0.0,4,937
+O000002842,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.0,0,0.0,6,0.0,0,1,16,0.0,6,938
+O000000043,9.554140127388536,Medium,"pincode_mismatch_flag, late_night_order_flag",Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,939
+O000004469,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,11,76,0.1241495754084521,0,0.0,3,0.1241495754084521,0,11,76,0.0,3,940
+O000003833,9.554140127388536,Medium,payment_fail_flag,Monitor,1,35,0.0,5,0.0,3,0.0,5,1,35,0.0,3,941
+O000003484,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,7,0.0,2,1,29,0.0,7,942
+O000002573,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,943
+O000001608,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,944
+O000000521,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,66,0.0,0,0.0,2,0.0,0,1,66,0.0,2,945
+O000004501,9.554140127388536,Medium,payment_fail_flag,Monitor,1,59,0.0,2,0.0,2,0.0,2,1,59,0.0,2,946
+O000003733,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.0,5,0.0,0,1,25,0.0,5,947
+O000000645,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,23,0.0,0,0.0,1,0.0,0,1,23,0.0,1,948
+O000002447,9.554140127388536,Medium,order_value_zscore_by_category,Monitor,1,63,0.0,0,0.0,8,0.0,0,1,63,0.0,8,949
+O000002605,9.554140127388536,Medium,"shared_ip_flag, late_night_order_flag",Monitor,14,62,0.0,1,0.0,4,0.0,1,14,62,0.0,4,950
+O000003785,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,63,0.2485188277863931,0,0.0,3,0.2485188277863931,0,1,63,0.0,3,951
+O000003582,9.554140127388536,Medium,"shared_ip_flag, cod_flag",Monitor,11,76,0.013548230855079656,0,0.0,8,0.013548230855079656,0,11,76,0.0,8,952
+O000004141,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,74,0.04709428275407366,0,0.0,9,0.04709428275407366,0,1,74,0.0,9,953
+O000001376,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,55,0.0,0,0.0,8,0.0,0,1,55,0.0,8,954
+O000003183,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,55,0.018189397097275378,0,0.0,10,0.018189397097275378,0,1,55,0.0,10,955
+O000002553,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.0,5,0.0,0,1,25,0.0,5,956
+O000001755,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,2,0.0,4,0.0,2,1,21,0.0,4,957
+O000003817,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,7,0.0,2,1,27,0.0,7,958
+O000001676,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,959
+O000004551,9.554140127388536,Medium,"pincode_mismatch_flag, late_night_order_flag",Monitor,1,16,0.0,1,0.0,2,0.0,1,1,16,0.0,2,960
+O000002473,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,2,0.0,5,0.0,2,1,21,0.0,5,961
+O000000226,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,2,0.0,2,0.0,2,1,29,0.0,2,962
+O000003436,9.554140127388536,Medium,payment_fail_flag,Monitor,1,23,0.009067251806649924,2,0.0,9,0.009067251806649924,2,1,23,0.0,9,963
+O000000582,9.554140127388536,Medium,high_refund_ratio,Monitor,1,19,0.0,0,0.882872236676165,6,0.0,0,1,19,0.882872236676165,6,964
+O000004238,9.554140127388536,Medium,payment_fail_flag,Monitor,1,59,0.0,3,0.7970743765669221,6,0.0,3,1,59,0.7970743765669221,6,965
+O000002776,9.554140127388536,Medium,high_refund_ratio,Monitor,1,74,0.0,0,0.8648854961832061,3,0.0,0,1,74,0.8648854961832061,3,966
+O000001670,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,967
+O000002313,9.554140127388536,Medium,payment_fail_flag,Monitor,1,16,0.0,5,0.0,2,0.0,5,1,16,0.0,2,968
+O000001803,9.554140127388536,Medium,high_refund_ratio,Monitor,1,28,0.0,0,0.9253467404142168,4,0.0,0,1,28,0.9253467404142168,4,969
+O000003128,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.05531157007422813,2,0.0,3,0.05531157007422813,2,1,27,0.0,3,970
+O000000468,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,2,0.0,1,0.0,2,1,21,0.0,1,971
+O000002893,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,66,0.0,0,0.0,5,0.0,0,1,66,0.0,5,972
+O000001704,9.554140127388536,Medium,payment_fail_flag,Monitor,1,66,0.0,2,0.7996016351487499,2,0.0,2,1,66,0.7996016351487499,2,973
+O000003640,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,974
+O000001673,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.0,2,0.0,8,0.0,2,1,21,0.0,8,975
+O000000396,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.09349617250043826,2,0.0,1,0.09349617250043826,2,1,21,0.0,1,976
+O000001911,9.554140127388536,Medium,high_refund_ratio,Monitor,1,29,0.0,1,0.9473375422485811,5,0.0,1,1,29,0.9473375422485811,5,977
+O000001083,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,978
+O000002438,9.554140127388536,Medium,high_refund_ratio,Monitor,1,19,0.0,1,0.9788473713196502,9,0.0,1,1,19,0.9788473713196502,9,979
+O000003792,9.554140127388536,Medium,high_refund_ratio,Monitor,1,74,0.023653033649396995,1,0.8528448957219817,4,0.023653033649396995,1,1,74,0.8528448957219817,4,980
+O000000056,9.554140127388536,Medium,high_refund_ratio,Monitor,1,29,0.0,0,0.9979645411657283,3,0.0,0,1,29,0.9979645411657283,3,981
+O000001293,9.554140127388536,Medium,payment_fail_flag,Monitor,1,21,0.1478442460867476,2,0.0,3,0.1478442460867476,2,1,21,0.0,3,982
+O000002278,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,62,0.0,1,0.0,7,0.0,1,1,62,0.0,7,983
+O000000849,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,16,0.0,1,0.0,2,0.0,1,1,16,0.0,2,984
+O000002685,9.554140127388536,Medium,high_refund_ratio,Monitor,1,31,0.2841328832668462,0,0.8649086319399241,2,0.2841328832668462,0,1,31,0.8649086319399241,2,985
+O000002724,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,59,0.0,0,0.0,3,0.0,0,1,59,0.0,3,986
+O000003586,9.554140127388536,Medium,"high_user_refund_flag, late_night_order_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,987
+O000002129,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,29,0.09367169631636055,0,0.0,5,0.09367169631636055,0,1,29,0.0,5,988
+O000003039,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,28,0.0,1,0.0,1,0.0,1,1,28,0.0,1,989
+O000004011,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,59,0.0,0,0.0,6,0.0,0,1,59,0.0,6,990
+O000003707,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,62,0.0,0,0.0,8,0.0,0,1,62,0.0,8,991
+O000004119,9.554140127388536,Medium,payment_fail_flag,Monitor,1,25,0.0,2,0.0,4,0.0,2,1,25,0.0,4,992
+O000003014,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,993
+O000002517,9.554140127388536,Medium,payment_fail_flag,Monitor,1,23,0.0,3,0.0,3,0.0,3,1,23,0.0,3,994
+O000000265,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,21,0.10991879748835548,0,0.0,1,0.10991879748835548,0,1,21,0.0,1,995
+O000001053,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,27,0.0,0,0.0,5,0.0,0,1,27,0.0,5,996
+O000000620,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,997
+O000001536,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,18,0.017348079972335596,0,0.0,5,0.017348079972335596,0,1,18,0.0,5,998
+O000004616,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,20,0.0,0,0.0,6,0.0,0,1,20,0.0,6,999
+O000001833,9.554140127388536,Medium,high_refund_ratio,Monitor,1,74,0.0,0,0.8617617185026961,5,0.0,0,1,74,0.8617617185026961,5,1000
+O000002318,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,29,0.0,0,0.0,5,0.0,0,1,29,0.0,5,1001
+O000003697,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,7,0.0,0,1,74,0.0,7,1002
+O000000548,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,29,0.0479063335366691,0,0.0,6,0.0479063335366691,0,1,29,0.0,6,1003
+O000004352,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,1,0.0,5,0.0,1,1,77,0.0,5,1004
+O000000467,9.554140127388536,Medium,high_refund_ratio,Monitor,1,26,0.0,0,0.9120108526578301,9,0.0,0,1,26,0.9120108526578301,9,1005
+O000001641,9.554140127388536,Medium,"pincode_reuse_flag, late_night_order_flag",Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,1006
+O000004204,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.2801669795197938,2,0.0,4,0.2801669795197938,2,1,74,0.0,4,1007
+O000001955,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,4,0.0,0,1,21,0.0,4,1008
+O000001972,9.554140127388536,Medium,payment_fail_flag,Monitor,1,35,0.0,2,0.0,8,0.0,2,1,35,0.0,8,1009
+O000001614,9.554140127388536,Medium,payment_fail_flag,Monitor,1,63,0.019926570587385485,2,0.0,3,0.019926570587385485,2,1,63,0.0,3,1010
+O000001061,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,1011
+O000001310,9.554140127388536,Medium,"high_user_rto_flag, cod_flag",Monitor,1,55,0.044201109153165684,0,0.0,3,0.044201109153165684,0,1,55,0.0,3,1012
+O000004422,9.554140127388536,Medium,payment_fail_flag,Monitor,1,29,0.0,5,0.0,3,0.0,5,1,29,0.0,3,1013
+O000000815,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.0,0,0.0,10,0.0,0,1,77,0.0,10,1014
+O000001815,9.554140127388536,Medium,"high_user_rto_flag, late_night_order_flag",Monitor,1,55,0.0,1,0.0,4,0.0,1,1,55,0.0,4,1015
+O000002366,9.554140127388536,Medium,payment_fail_flag,Monitor,1,74,0.053752343602181056,2,0.0,3,0.053752343602181056,2,1,74,0.0,3,1016
+O000002012,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.006323735746892477,0,0.0,7,0.006323735746892477,0,1,16,0.0,7,1017
+O000000304,9.554140127388536,Medium,"pincode_reuse_flag, cod_flag",Monitor,1,77,0.18229463370172042,0,0.0,6,0.18229463370172042,0,1,77,0.0,6,1018
+O000001980,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,5,0.0,2,1,27,0.0,5,1019
+O000003050,9.554140127388536,Medium,"pincode_mismatch_flag, cod_flag",Monitor,1,16,0.0,0,0.0,10,0.0,0,1,16,0.0,10,1020
+O000001117,9.554140127388536,Medium,payment_fail_flag,Monitor,1,18,0.0,2,0.0,4,0.0,2,1,18,0.0,4,1021
+O000003141,9.554140127388536,Medium,high_refund_ratio,Monitor,1,27,0.0,0,0.9952790777020871,6,0.0,0,1,27,0.9952790777020871,6,1022
+O000003435,9.554140127388536,Medium,payment_fail_flag,Monitor,1,76,0.0,2,0.0,7,0.0,2,1,76,0.0,7,1023
+O000002056,9.554140127388536,Medium,"high_user_refund_flag, cod_flag",Monitor,1,28,0.08107286423673275,0,0.0,5,0.08107286423673275,0,1,28,0.0,5,1024
+O000003192,9.554140127388536,Medium,payment_fail_flag,Monitor,1,27,0.0,2,0.0,8,0.0,2,1,27,0.0,8,1025
+O000001266,8.9171974522293,Medium,"high_session_burst_flag, new_user_flag",Monitor,1,22,0.0,0,0.0,10,0.0,0,1,22,0.0,10,1026
+O000000103,8.9171974522293,Medium,"high_session_burst_flag, new_user_flag",Monitor,1,18,0.0,0,0.0,7,0.0,0,1,18,0.0,7,1027
+O000003395,8.9171974522293,Medium,"multi_coupon_user_flag, rto_flag",Monitor,1,25,0.009613651384966653,0,0.0,2,0.009613651384966653,0,1,25,0.0,2,1028
+O000000274,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,31,0.0,0,0.0,5,0.0,0,1,31,0.0,5,1029
+O000002805,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,16,0.0,1,0.0,3,0.0,1,1,16,0.0,3,1030
+O000001365,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1031
+O000002334,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,1032
+O000002444,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,1033
+O000001346,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,27,0.0,0,0.0,7,0.0,0,1,27,0.0,7,1034
+O000002453,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,63,0.0,1,0.0,3,0.0,1,1,63,0.0,3,1035
+O000002560,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,36,0.0,0,0.0,11,0.0,0,1,36,0.0,11,1036
+O000002907,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,31,0.10703177345226704,0,0.0,5,0.10703177345226704,0,1,31,0.0,5,1037
+O000003063,8.280254777070065,Medium,"multi_coupon_user_flag, late_night_order_flag",Monitor,1,23,0.0,0,0.7105785255138481,1,0.0,0,1,23,0.7105785255138481,1,1038
+O000001988,8.280254777070065,Medium,"multi_coupon_user_flag, late_night_order_flag",Monitor,1,55,0.02872968811050587,0,0.0,3,0.02872968811050587,0,1,55,0.0,3,1039
+O000002304,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,26,0.0,0,0.0,4,0.0,0,1,26,0.0,4,1040
+O000000721,8.280254777070065,Medium,"multi_coupon_user_flag, late_night_order_flag",Monitor,1,27,0.057056891426441304,0,0.0,8,0.057056891426441304,0,1,27,0.0,8,1041
+O000000415,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,27,0.0,0,0.0,7,0.0,0,1,27,0.0,7,1042
+O000000146,8.280254777070065,Medium,"multi_coupon_user_flag, cod_flag",Monitor,1,27,0.05431618100758688,0,0.0,8,0.05431618100758688,0,1,27,0.0,8,1043
+O000004152,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,21,0.12372072767583189,0,0.0,3,0.12372072767583189,0,1,21,0.0,3,1044
+O000000203,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,18,0.0,0,0.0,8,0.0,0,1,18,0.0,8,1045
+O000004223,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,28,0.24794085123053045,1,0.0,4,0.24794085123053045,1,1,28,0.0,4,1046
+O000000036,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,55,0.0,0,0.0,6,0.0,0,1,55,0.0,6,1047
+O000000477,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,27,0.24327467170083053,0,0.0,1,0.24327467170083053,0,1,27,0.0,1,1048
+O000001157,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,28,0.14914243102162567,0,0.0,3,0.14914243102162567,0,1,28,0.0,3,1049
+O000002010,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,1050
+O000003781,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,76,0.0,0,0.0,3,0.0,0,1,76,0.0,3,1051
+O000003616,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,31,0.0,0,0.0,6,0.0,0,1,31,0.0,6,1052
+O000000972,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,1053
+O000000345,8.280254777070065,Medium,"multi_coupon_user_flag, late_night_order_flag",Monitor,1,25,0.025406746126265176,0,0.0,3,0.025406746126265176,0,1,25,0.0,3,1054
+O000002194,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,62,0.0,0,0.0,9,0.0,0,1,62,0.0,9,1055
+O000002126,8.280254777070065,Medium,"multi_coupon_user_flag, late_night_order_flag",Monitor,1,25,0.07338506980754765,0,0.0,2,0.07338506980754765,0,1,25,0.0,2,1056
+O000001349,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,29,0.0,0,0.0,6,0.0,0,1,29,0.0,6,1057
+O000001624,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,28,0.01602252553456486,0,0.0,8,0.01602252553456486,0,1,28,0.0,8,1058
+O000000862,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,27,0.012469683083004446,0,0.0,6,0.012469683083004446,0,1,27,0.0,6,1059
+O000000066,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,16,0.0,1,0.0,1,0.0,1,1,16,0.0,1,1060
+O000002854,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,26,0.0,0,0.0,9,0.0,0,1,26,0.0,9,1061
+O000001818,8.280254777070065,Medium,"high_session_burst_flag, cod_flag",Monitor,1,16,0.0,0,0.0,1,0.0,0,1,16,0.0,1,1062
+O000002604,8.280254777070065,Medium,"high_session_burst_flag, late_night_order_flag",Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,1063
+O000000502,7.643312101910828,Medium,"qty_outlier_flag, new_user_flag",Monitor,1,16,0.015846136130986274,0,0.0,26,0.015846136130986274,0,1,16,0.0,26,1064
+O000004343,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,55,0.03138672843574823,0,0.0,12,0.03138672843574823,0,1,55,0.0,12,1065
+O000000999,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,8,0.0,0,1,27,0.0,8,1066
+O000000075,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,74,0.0,0,0.0,8,0.0,0,1,74,0.0,8,1067
+O000001899,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,29,0.0,0,0.0,2,0.0,0,1,29,0.0,2,1068
+O000004114,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,27,0.0,1,0.0,3,0.0,1,1,27,0.0,3,1069
+O000000082,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,59,0.0,0,0.0,3,0.0,0,1,59,0.0,3,1070
+O000000070,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,59,0.0,0,0.0,2,0.0,0,1,59,0.0,2,1071
+O000001861,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,63,0.0,0,0.0,7,0.0,0,1,63,0.0,7,1072
+O000001298,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,29,0.021979741711659197,0,0.0,7,0.021979741711659197,0,1,29,0.0,7,1073
+O000002485,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,26,0.06611366260875697,0,0.0,3,0.06611366260875697,0,1,26,0.0,3,1074
+O000000281,7.006369426751593,Medium,"rto_flag, late_night_order_flag",Monitor,1,76,0.0,0,0.0,8,0.0,0,1,76,0.0,8,1075
+O000000657,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,24,0.0,0,0.0,9,0.0,0,1,24,0.0,9,1076
+O000004571,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,26,0.0,0,0.0,5,0.0,0,1,26,0.0,5,1077
+O000004151,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,23,0.0,0,0.0,4,0.0,0,1,23,0.0,4,1078
+O000003844,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,1079
+O000002577,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,21,0.0,0,0.0,1,0.0,0,1,21,0.0,1,1080
+O000000984,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,5,0.0,0,1,28,0.0,5,1081
+O000002452,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,28,0.0,0,0.0,7,0.0,0,1,28,0.0,7,1082
+O000001076,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,63,0.0,1,0.0,6,0.0,1,1,63,0.0,6,1083
+O000000825,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,29,0.0,0,0.0,2,0.0,0,1,29,0.0,2,1084
+O000002397,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,21,0.012581385839650237,0,0.0,7,0.012581385839650237,0,1,21,0.0,7,1085
+O000000844,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,29,0.0,0,0.0,3,0.0,0,1,29,0.0,3,1086
+O000000104,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,23,0.0,0,0.0,7,0.0,0,1,23,0.0,7,1087
+O000001578,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,66,0.0,0,0.0,6,0.0,0,1,66,0.0,6,1088
+O000002923,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1089
+O000004196,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,18,0.0,0,0.0,6,0.0,0,1,18,0.0,6,1090
+O000004234,7.006369426751593,Medium,"qty_outlier_flag, late_night_order_flag",Monitor,1,27,0.0,0,0.0,27,0.0,0,1,27,0.0,27,1091
+O000000921,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,23,0.0,0,0.0,1,0.0,0,1,23,0.0,1,1092
+O000002569,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,28,0.0,0,0.0,2,0.0,0,1,28,0.0,2,1093
+O000003876,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,23,0.08001280204832774,0,0.0,3,0.08001280204832774,0,1,23,0.0,3,1094
+O000000471,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,21,0.05651164893456704,0,0.0,6,0.05651164893456704,0,1,21,0.0,6,1095
+O000003046,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,25,0.0,0,0.0,7,0.0,0,1,25,0.0,7,1096
+O000002953,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,18,0.0,0,0.0,4,0.0,0,1,18,0.0,4,1097
+O000001244,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,22,0.0,0,0.0,4,0.0,0,1,22,0.0,4,1098
+O000002130,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,1099
+O000001592,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,55,0.0,0,0.0,4,0.0,0,1,55,0.0,4,1100
+O000002735,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,18,0.0,0,0.0,7,0.0,0,1,18,0.0,7,1101
+O000000530,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,62,0.09961548423086884,0,0.0,4,0.09961548423086884,0,1,62,0.0,4,1102
+O000000035,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1103
+O000002006,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,20,0.0,0,0.0,5,0.0,0,1,20,0.0,5,1104
+O000001201,7.006369426751593,Medium,"rto_flag, late_night_order_flag",Monitor,1,63,0.0,0,0.0,1,0.0,0,1,63,0.0,1,1105
+O000000695,7.006369426751593,Medium,"rto_flag, late_night_order_flag",Monitor,1,29,0.0,0,0.0,3,0.0,0,1,29,0.0,3,1106
+O000000618,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,36,0.0,1,0.7055734366564849,6,0.0,1,1,36,0.7055734366564849,6,1107
+O000000818,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,26,0.0,0,0.0,8,0.0,0,1,26,0.0,8,1108
+O000002022,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1109
+O000001702,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,76,0.0,0,0.0,3,0.0,0,1,76,0.0,3,1110
+O000003601,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,18,0.0,0,0.0,7,0.0,0,1,18,0.0,7,1111
+O000002994,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,76,0.0,1,0.0,1,0.0,1,1,76,0.0,1,1112
+O000000301,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,55,0.099998664369382,0,0.0,6,0.099998664369382,0,1,55,0.0,6,1113
+O000001627,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,29,0.018418874680432525,0,0.0,3,0.018418874680432525,0,1,29,0.0,3,1114
+O000004355,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,29,0.04072573255411432,0,0.0,1,0.04072573255411432,0,1,29,0.0,1,1115
+O000000830,7.006369426751593,Medium,"rto_flag, late_night_order_flag",Monitor,1,25,0.0,0,0.0,4,0.0,0,1,25,0.0,4,1116
+O000002574,7.006369426751593,Medium,"qty_outlier_flag, late_night_order_flag",Monitor,1,18,0.006843708852200527,1,0.0,14,0.006843708852200527,1,1,18,0.0,14,1117
+O000000356,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,25,0.0,0,0.0,2,0.0,0,1,25,0.0,2,1118
+O000000049,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,36,0.024531750217719285,0,0.0,3,0.024531750217719285,0,1,36,0.0,3,1119
+O000004338,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,55,0.0,0,0.0,3,0.0,0,1,55,0.0,3,1120
+O000001521,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,20,0.0,0,0.0,5,0.0,0,1,20,0.0,5,1121
+O000001613,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,17,0.0,0,0.0,5,0.0,0,1,17,0.0,5,1122
+O000001412,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,59,0.0,0,0.0,3,0.0,0,1,59,0.0,3,1123
+O000000057,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,31,0.0,0,0.0,9,0.0,0,1,31,0.0,9,1124
+O000003689,7.006369426751593,Medium,"qty_outlier_flag, late_night_order_flag",Monitor,1,26,0.03223780669437399,0,0.0,22,0.03223780669437399,0,1,26,0.0,22,1125
+O000000014,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,36,0.0,1,0.0,2,0.0,1,1,36,0.0,2,1126
+O000000161,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1127
+O000002017,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,23,0.0,0,0.0,3,0.0,0,1,23,0.0,3,1128
+O000002522,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,63,0.0,0,0.0,2,0.0,0,1,63,0.0,2,1129
+O000003721,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,27,0.008496636924897164,0,0.0,4,0.008496636924897164,0,1,27,0.0,4,1130
+O000000898,7.006369426751593,Medium,"new_user_flag, cod_flag",Monitor,1,28,0.0,0,0.0,5,0.0,0,1,28,0.0,5,1131
+O000004306,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,76,0.0,0,0.0,10,0.0,0,1,76,0.0,10,1132
+O000002493,7.006369426751593,Medium,"rto_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,1133
+O000003190,7.006369426751593,Medium,"new_user_flag, late_night_order_flag",Monitor,1,23,0.0,1,0.0,5,0.0,1,1,23,0.0,5,1134
+O000004477,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,26,0.0700200432373767,0,0.0,5,0.0700200432373767,0,1,26,0.0,5,1135
+O000001797,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.05584366751424944,0,0.0,4,0.05584366751424944,0,1,16,0.0,4,1136
+O000003700,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,76,0.0,0,0.0,5,0.0,0,1,76,0.0,5,1137
+O000002641,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,4,0.0,0,1,27,0.0,4,1138
+O000002000,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.0,0,0.0,8,0.0,0,1,28,0.0,8,1139
+O000003849,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,29,0.0,1,0.0,5,0.0,1,1,29,0.0,5,1140
+O000002260,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,4,0.0,0,1,27,0.0,4,1141
+O000003143,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,2,0.0,0,1,29,0.0,2,1142
+O000004396,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,1143
+O000000933,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,2,0.0,1,1,77,0.0,2,1144
+O000000108,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,21,0.0,1,0.0,4,0.0,1,1,21,0.0,4,1145
+O000001032,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,1146
+O000001556,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,7,0.0,0,1,21,0.0,7,1147
+O000004043,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,1148
+O000000424,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,5,0.0,1,1,77,0.0,5,1149
+O000003431,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,1,0.0,1,1,77,0.0,1,1150
+O000003552,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1151
+O000003336,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,1152
+O000000391,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,59,0.04175689636021837,0,0.7297863792011031,7,0.04175689636021837,0,1,59,0.7297863792011031,7,1153
+O000002968,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,8,0.0,1,1,77,0.0,8,1154
+O000002580,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.12297803612274848,0,0.0,5,0.12297803612274848,0,1,77,0.0,5,1155
+O000003512,6.369426751592357,Medium,shared_ip_flag,Monitor,14,74,0.0,0,0.0,6,0.0,0,14,74,0.0,6,1156
+O000001437,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,26,0.0,0,0.0,8,0.0,0,1,26,0.0,8,1157
+O000000957,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1158
+O000001625,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,1159
+O000000474,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,1160
+O000000995,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,1161
+O000003883,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,76,0.0,0,0.0,7,0.0,0,1,76,0.0,7,1162
+O000000637,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,26,0.0,1,0.0,9,0.0,1,1,26,0.0,9,1163
+O000000699,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,1164
+O000003139,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,7,0.0,1,1,77,0.0,7,1165
+O000002775,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,4,0.0,0,1,16,0.0,4,1166
+O000003694,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,25,0.0,0,0.0,7,0.0,0,1,25,0.0,7,1167
+O000001944,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,4,0.0,0,1,28,0.0,4,1168
+O000001538,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,1169
+O000003216,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,10,0.0,0,1,77,0.0,10,1170
+O000001291,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.01431831401852432,0,0.7525352943846747,6,0.01431831401852432,0,1,77,0.7525352943846747,6,1171
+O000003598,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,1172
+O000000013,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,23,0.0,0,0.0,8,0.0,0,1,23,0.0,8,1173
+O000000438,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,23,0.01876057627487496,0,0.0,8,0.01876057627487496,0,1,23,0.0,8,1174
+O000002743,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,11,0.0,0,1,77,0.0,11,1175
+O000001648,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,25,0.0,1,0.0,6,0.0,1,1,25,0.0,6,1176
+O000004009,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,1177
+O000002966,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,7,0.0,0,1,26,0.0,7,1178
+O000002409,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,5,0.0,0,1,27,0.0,5,1179
+O000003501,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,63,0.0,0,0.0,6,0.0,0,1,63,0.0,6,1180
+O000002705,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,1,0.0,0,1,21,0.0,1,1181
+O000002013,6.369426751592357,Medium,shared_ip_flag,Monitor,10,66,0.0,0,0.0,1,0.0,0,10,66,0.0,1,1182
+O000002859,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.07862129693691426,0,0.0,3,0.07862129693691426,0,1,77,0.0,3,1183
+O000004503,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,1184
+O000004022,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,22,0.0,0,0.0,2,0.0,0,1,22,0.0,2,1185
+O000003151,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,26,0.07297714647680932,0,0.0,3,0.07297714647680932,0,1,26,0.0,3,1186
+O000004148,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,6,0.0,0,1,62,0.0,6,1187
+O000002995,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.0,0,0.0,2,0.0,0,1,19,0.0,2,1188
+O000004189,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.0,0,0.0,7,0.0,0,1,19,0.0,7,1189
+O000002148,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,1,0.0,0,1,77,0.0,1,1190
+O000002113,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,10,0.0,0,1,77,0.0,10,1191
+O000000040,6.369426751592357,Medium,shared_ip_flag,Monitor,11,76,0.06371455877668047,0,0.0,1,0.06371455877668047,0,11,76,0.0,1,1192
+O000004028,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,62,0.0,0,0.0,5,0.0,0,1,62,0.0,5,1193
+O000000457,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,28,0.0,1,0.0,3,0.0,1,1,28,0.0,3,1194
+O000003698,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,8,0.0,0,1,23,0.0,8,1195
+O000000989,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.25000250393117196,0,0.0,5,0.25000250393117196,0,1,19,0.0,5,1196
+O000000868,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,3,0.0,0,1,55,0.0,3,1197
+O000000300,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.02460056876514985,0,0.0,10,0.02460056876514985,0,1,26,0.0,10,1198
+O000001754,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,6,0.0,0,1,23,0.0,6,1199
+O000000540,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,2,0.0,0,1,55,0.0,2,1200
+O000001585,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,7,0.0,0,1,16,0.0,7,1201
+O000001858,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,1202
+O000004133,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,10,0.0,0,1,28,0.0,10,1203
+O000001610,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,17,0.0,0,0.0,6,0.0,0,1,17,0.0,6,1204
+O000001618,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,5,0.0,0,1,29,0.0,5,1205
+O000002425,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,4,0.0,0,1,21,0.0,4,1206
+O000004349,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,3,0.0,0,1,62,0.0,3,1207
+O000003824,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,31,0.0,0,0.0,5,0.0,0,1,31,0.0,5,1208
+O000002344,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,14,0.0,0,0.0,3,0.0,0,1,14,0.0,3,1209
+O000003559,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,18,0.0,0,0.0,9,0.0,0,1,18,0.0,9,1210
+O000002906,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0062956533235540854,0,0.0,3,0.0062956533235540854,0,1,23,0.0,3,1211
+O000000836,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,20,0.021762754062018046,0,0.0,4,0.021762754062018046,0,1,20,0.0,4,1212
+O000003121,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,4,0.0,0,1,18,0.0,4,1213
+O000000218,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.7696533481392205,5,0.0,0,1,77,0.7696533481392205,5,1214
+O000002249,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,1215
+O000003509,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,1216
+O000002519,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,1,0.0,0,1,55,0.0,1,1217
+O000004608,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.0,0,0.0,1,0.0,0,1,19,0.0,1,1218
+O000003082,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,2,0.0,0,1,62,0.0,2,1219
+O000000225,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,10,0.0,0,1,26,0.0,10,1220
+O000004137,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,35,0.0,0,0.0,2,0.0,0,1,35,0.0,2,1221
+O000003805,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,3,0.0,0,1,62,0.0,3,1222
+O000003054,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,31,0.0,0,0.0,3,0.0,0,1,31,0.0,3,1223
+O000000273,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.031214168735472406,0,0.0,2,0.031214168735472406,0,1,18,0.0,2,1224
+O000002650,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.1241495754084521,0,0.0,3,0.1241495754084521,0,1,29,0.0,3,1225
+O000001671,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,1,0.0,0,1,28,0.0,1,1226
+O000004199,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,24,0.0,0,0.0,4,0.0,0,1,24,0.0,4,1227
+O000001304,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,7,0.0,0,1,27,0.0,7,1228
+O000000432,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,1229
+O000000906,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,76,0.0,0,0.0,5,0.0,0,1,76,0.0,5,1230
+O000003196,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,36,0.0,0,0.0,6,0.0,0,1,36,0.0,6,1231
+O000003473,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1232
+O000002806,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,1233
+O000004418,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,1234
+O000003265,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,74,0.032351431443003245,0,0.0,7,0.032351431443003245,0,1,74,0.0,7,1235
+O000003593,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,1236
+O000002544,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0509071656926429,0,0.0,1,0.0509071656926429,0,1,28,0.0,1,1237
+O000001146,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,1238
+O000001358,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,35,0.0,0,0.0,3,0.0,0,1,35,0.0,3,1239
+O000003115,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,19,0.0,0,0.0,7,0.0,0,1,19,0.0,7,1240
+O000000019,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,7,0.0,0,1,27,0.0,7,1241
+O000001164,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,59,0.0,0,0.0,4,0.0,0,1,59,0.0,4,1242
+O000002829,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,66,0.0,0,0.0,3,0.0,0,1,66,0.0,3,1243
+O000000902,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,1244
+O000000158,6.369426751592357,Medium,shared_ip_flag,Monitor,14,62,0.0,0,0.0,6,0.0,0,14,62,0.0,6,1245
+O000001395,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,5,0.0,0,1,18,0.0,5,1246
+O000002652,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,76,0.0,0,0.0,3,0.0,0,1,76,0.0,3,1247
+O000003713,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,76,0.0,0,0.0,4,0.0,0,1,76,0.0,4,1248
+O000002458,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,4,0.0,0,1,66,0.0,4,1249
+O000001333,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,36,0.06954102920723226,0,0.0,2,0.06954102920723226,0,1,36,0.0,2,1250
+O000001027,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,3,0.0,0,1,66,0.0,3,1251
+O000001387,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,5,0.0,0,1,23,0.0,5,1252
+O000003041,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,1253
+O000003397,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,10,0.0,0,1,77,0.0,10,1254
+O000003738,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,3,0.0,1,1,77,0.0,3,1255
+O000001666,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,4,0.0,0,1,28,0.0,4,1256
+O000001539,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,7,0.0,0,1,16,0.0,7,1257
+O000001829,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0113272251271835,0,0.0,5,0.0113272251271835,0,1,16,0.0,5,1258
+O000003078,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.018335973713548084,0,0.0,8,0.018335973713548084,0,1,16,0.0,8,1259
+O000002040,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.0,0,0.0,1,0.0,0,1,20,0.0,1,1260
+O000000864,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,31,0.0,0,0.0,2,0.0,0,1,31,0.0,2,1261
+O000002572,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,5,0.0,1,1,77,0.0,5,1262
+O000003847,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0,0,0.0,5,0.0,0,1,63,0.0,5,1263
+O000001692,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,1264
+O000000325,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,24,0.010672785730485478,0,0.0,6,0.010672785730485478,0,1,24,0.0,6,1265
+O000000643,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,76,0.0,0,0.0,4,0.0,0,1,76,0.0,4,1266
+O000002651,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,76,0.0,1,0.0,1,0.0,1,1,76,0.0,1,1267
+O000000669,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,1268
+O000002952,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,6,0.0,0,1,77,0.0,6,1269
+O000003659,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,4,0.0,0,1,18,0.0,4,1270
+O000003144,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,5,0.0,0,1,16,0.0,5,1271
+O000004337,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,4,0.0,0,1,26,0.0,4,1272
+O000002051,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1273
+O000001273,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,5,0.0,0,1,26,0.0,5,1274
+O000000137,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.008631674577236762,1,0.0,6,0.008631674577236762,1,1,16,0.0,6,1275
+O000001407,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,3,0.0,0,1,66,0.0,3,1276
+O000002480,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,1,0.0,0,1,16,0.0,1,1277
+O000003352,6.369426751592357,Medium,shared_ip_flag,Monitor,11,76,0.0,1,0.0,2,0.0,1,11,76,0.0,2,1278
+O000002708,6.369426751592357,Medium,shared_ip_flag,Monitor,11,76,0.0,0,0.0,2,0.0,0,11,76,0.0,2,1279
+O000001729,6.369426751592357,Medium,shared_ip_flag,Monitor,11,76,0.0,0,0.0,5,0.0,0,11,76,0.0,5,1280
+O000001131,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,22,0.0,0,0.0,6,0.0,0,1,22,0.0,6,1281
+O000003917,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.015272480136230521,0,0.0,8,0.015272480136230521,0,1,28,0.0,8,1282
+O000003877,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0,0,0.0,7,0.0,0,1,63,0.0,7,1283
+O000003864,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,19,0.0,0,0.0,6,0.0,0,1,19,0.0,6,1284
+O000002811,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,1,0.0,0,1,66,0.0,1,1285
+O000001186,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,59,0.0,1,0.0,5,0.0,1,1,59,0.0,5,1286
+O000001517,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,35,0.0,1,0.0,10,0.0,1,1,35,0.0,10,1287
+O000001334,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,35,0.0,0,0.0,3,0.0,0,1,35,0.0,3,1288
+O000004254,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,74,0.21981886925173658,0,0.0,4,0.21981886925173658,0,1,74,0.0,4,1289
+O000001425,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,36,0.0,0,0.0,3,0.0,0,1,36,0.0,3,1290
+O000001712,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,1,0.0,0,1,28,0.0,1,1291
+O000004368,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,74,0.0,0,0.0,5,0.0,0,1,74,0.0,5,1292
+O000000354,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,26,0.0,0,0.0,8,0.0,0,1,26,0.0,8,1293
+O000000635,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.08024796621560623,0,0.0,2,0.08024796621560623,0,1,21,0.0,2,1294
+O000003915,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.10000980007840062,0,0.0,2,0.10000980007840062,0,1,19,0.0,2,1295
+O000002796,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,2,0.0,0,1,66,0.0,2,1296
+O000004066,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,15,0.04043529947730636,0,0.0,7,0.04043529947730636,0,1,15,0.0,7,1297
+O000003297,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,6,0.0,0,1,16,0.0,6,1298
+O000003691,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.0,0,0.0,8,0.0,0,1,25,0.0,8,1299
+O000000096,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,18,0.06619813100610127,0,0.0,2,0.06619813100610127,0,1,18,0.0,2,1300
+O000001292,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,31,0.01825949295822654,0,0.0,7,0.01825949295822654,0,1,31,0.0,7,1301
+O000000187,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.08725272577515322,0,0.0,4,0.08725272577515322,0,1,23,0.0,4,1302
+O000000757,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,1,0.0,0,1,55,0.0,1,1303
+O000003001,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,6,0.0,0,1,66,0.0,6,1304
+O000003482,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,55,0.0,0,0.0,1,0.0,0,1,55,0.0,1,1305
+O000003891,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,4,0.0,0,1,26,0.0,4,1306
+O000004154,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,26,0.0,0,0.0,5,0.0,0,1,26,0.0,5,1307
+O000002751,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,5,0.0,0,1,29,0.0,5,1308
+O000003789,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,22,0.0,0,0.0,5,0.0,0,1,22,0.0,5,1309
+O000004029,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,63,0.0,0,0.0,5,0.0,0,1,63,0.0,5,1310
+O000003635,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,4,0.0,0,1,77,0.0,4,1311
+O000004044,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,1312
+O000003747,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,21,0.0,0,0.0,7,0.0,0,1,21,0.0,7,1313
+O000003021,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,28,0.0,0,0.0,1,0.0,0,1,28,0.0,1,1314
+O000001932,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,1315
+O000000085,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,3,0.0,0,1,23,0.0,3,1316
+O000004294,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0206284455950533,0,0.0,2,0.0206284455950533,0,1,27,0.0,2,1317
+O000002151,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,2,0.0,0,1,66,0.0,2,1318
+O000001528,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,5,0.0,0,1,27,0.0,5,1319
+O000003419,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.0,0,0.0,2,0.0,0,1,28,0.0,2,1320
+O000002183,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,59,0.0,1,0.0,8,0.0,1,1,59,0.0,8,1321
+O000001058,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1322
+O000001554,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,1323
+O000002451,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,23,0.0,0,0.0,6,0.0,0,1,23,0.0,6,1324
+O000003051,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,1,0.0,0,1,16,0.0,1,1325
+O000001542,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,36,0.0,0,0.0,2,0.0,0,1,36,0.0,2,1326
+O000004271,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,23,0.0,0,0.0,12,0.0,0,1,23,0.0,12,1327
+O000001563,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,23,0.06909474824637529,0,0.0,6,0.06909474824637529,0,1,23,0.0,6,1328
+O000004299,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,14,0.0,0,0.0,6,0.0,0,1,14,0.0,6,1329
+O000003162,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,8,0.0,0,1,27,0.0,8,1330
+O000003653,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,1331
+O000003472,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,7,0.0,0,1,55,0.0,7,1332
+O000000169,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,18,0.0,0,0.0,5,0.0,0,1,18,0.0,5,1333
+O000000083,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,18,0.1944113225154233,1,0.0,1,0.1944113225154233,1,1,18,0.0,1,1334
+O000000091,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,35,0.03926989412836543,1,0.0,9,0.03926989412836543,1,1,35,0.0,9,1335
+O000001877,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,9,0.0,0,1,62,0.0,9,1336
+O000000311,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,18,0.024791134690234775,0,0.0,4,0.024791134690234775,0,1,18,0.0,4,1337
+O000003338,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,5,0.0,0,1,28,0.0,5,1338
+O000001553,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,27,0.01493270018684541,0,0.0,5,0.01493270018684541,0,1,27,0.0,5,1339
+O000000314,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,6,0.0,1,1,77,0.0,6,1340
+O000003130,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,5,0.0,0,1,27,0.0,5,1341
+O000001970,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,2,0.0,0,1,18,0.0,2,1342
+O000003349,6.369426751592357,Medium,shared_ip_flag,Monitor,10,66,0.1388040641829993,0,0.0,3,0.1388040641829993,0,10,66,0.0,3,1343
+O000003118,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,66,0.0,1,0.0,2,0.0,1,1,66,0.0,2,1344
+O000000221,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,29,0.0,0,0.0,5,0.0,0,1,29,0.0,5,1345
+O000002596,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.01907041273140754,1,0.0,7,0.01907041273140754,1,1,16,0.0,7,1346
+O000003647,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,1347
+O000001301,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,1,0.0,7,0.0,1,1,16,0.0,7,1348
+O000000520,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,22,0.0,0,0.0,2,0.0,0,1,22,0.0,2,1349
+O000002779,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0,0,0.0,5,0.0,0,1,63,0.0,5,1350
+O000002598,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.17439467607932865,0,0.0,4,0.17439467607932865,0,1,63,0.0,4,1351
+O000004305,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.0,0,0.0,9,0.0,0,1,28,0.0,9,1352
+O000001235,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,15,0.0,0,0.0,10,0.0,0,1,15,0.0,10,1353
+O000000491,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,4,0.0,0,1,28,0.0,4,1354
+O000000164,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,8,0.0,0,1,77,0.0,8,1355
+O000000444,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,6,0.0,0,1,29,0.0,6,1356
+O000002940,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,21,0.0,0,0.0,3,0.0,0,1,21,0.0,3,1357
+O000003119,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,4,0.0,0,1,18,0.0,4,1358
+O000001315,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,5,0.0,0,1,18,0.0,5,1359
+O000001588,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,5,0.0,0,1,23,0.0,5,1360
+O000001677,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.0,0,0.0,9,0.0,0,1,19,0.0,9,1361
+O000002793,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,1362
+O000003578,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0304667506194906,0,0.0,6,0.0304667506194906,0,1,63,0.0,6,1363
+O000000936,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,31,0.0,0,0.0,7,0.0,0,1,31,0.0,7,1364
+O000002890,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.0,0,0.7669393008030242,5,0.0,0,1,20,0.7669393008030242,5,1365
+O000003378,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,1366
+O000001619,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.01396760214682045,1,0.0,6,0.01396760214682045,1,1,77,0.0,6,1367
+O000004281,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,1368
+O000003202,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.0,0,0.0,2,0.0,0,1,28,0.0,2,1369
+O000000114,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.0,1,0.0,10,0.0,1,1,20,0.0,10,1370
+O000002975,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.09999795295899777,0,0.0,5,0.09999795295899777,0,1,18,0.0,5,1371
+O000002069,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,66,0.0,1,0.0,4,0.0,1,1,66,0.0,4,1372
+O000001982,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,66,0.0,0,0.0,10,0.0,0,1,66,0.0,10,1373
+O000003672,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,62,0.0,0,0.0,8,0.0,0,1,62,0.0,8,1374
+O000002257,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,9,0.0,0,1,29,0.0,9,1375
+O000003962,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,9,0.0,0,1,28,0.0,9,1376
+O000002064,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,8,0.0,0,1,23,0.0,8,1377
+O000001948,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,74,0.0,0,0.0,2,0.0,0,1,74,0.0,2,1378
+O000000870,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,20,0.0,0,0.0,1,0.0,0,1,20,0.0,1,1379
+O000000107,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.028840829385344244,1,0.0,7,0.028840829385344244,1,1,28,0.0,7,1380
+O000003188,6.369426751592357,Medium,shared_ip_flag,Monitor,14,62,0.37994498396632165,1,0.0,3,0.37994498396632165,1,14,62,0.0,3,1381
+O000002277,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,19,0.009188885583442547,0,0.0,6,0.009188885583442547,0,1,19,0.0,6,1382
+O000004500,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,21,0.0,0,0.0,2,0.0,0,1,21,0.0,2,1383
+O000002765,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,3,0.0,0,1,21,0.0,3,1384
+O000003112,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.10608109900018564,0,0.0,3,0.10608109900018564,0,1,18,0.0,3,1385
+O000000820,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,1386
+O000002827,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,26,0.0,1,0.0,2,0.0,1,1,26,0.0,2,1387
+O000002533,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.0,0,0.0,3,0.0,0,1,25,0.0,3,1388
+O000004532,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,36,0.0,0,0.0,8,0.0,0,1,36,0.0,8,1389
+O000002813,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,5,0.0,0,1,29,0.0,5,1390
+O000001699,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,24,0.36921077504725897,0,0.0,4,0.36921077504725897,0,1,24,0.0,4,1391
+O000001112,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,24,0.0,1,0.0,2,0.0,1,1,24,0.0,2,1392
+O000004068,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,5,0.0,0,1,27,0.0,5,1393
+O000002280,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,8,0.0,0,1,29,0.0,8,1394
+O000000456,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,4,0.0,0,1,18,0.0,4,1395
+O000004070,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,16,0.0,0,0.0,8,0.0,0,1,16,0.0,8,1396
+O000003179,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,5,0.0,0,1,18,0.0,5,1397
+O000000525,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,63,0.0,0,0.0,10,0.0,0,1,63,0.0,10,1398
+O000002781,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,1399
+O000002913,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,59,0.0,0,0.0,9,0.0,0,1,59,0.0,9,1400
+O000000774,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,21,0.0,0,0.0,6,0.0,0,1,21,0.0,6,1401
+O000003491,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.0,0,0.0,2,0.0,0,1,20,0.0,2,1402
+O000000547,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.0,0,0.0,3,0.0,0,1,20,0.0,3,1403
+O000004358,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,1,0.0,0,1,66,0.0,1,1404
+O000001317,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.03173234822021192,0,0.0,7,0.03173234822021192,0,1,28,0.0,7,1405
+O000001491,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,74,0.029136510378424994,0,0.0,8,0.029136510378424994,0,1,74,0.0,8,1406
+O000002073,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,1407
+O000002815,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,76,0.0,0,0.0,3,0.0,0,1,76,0.0,3,1408
+O000001781,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.00905016278980318,0,0.0,3,0.00905016278980318,0,1,77,0.0,3,1409
+O000001640,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.0,0,0.0,9,0.0,0,1,19,0.0,9,1410
+O000004416,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0,0,0.0,6,0.0,0,1,63,0.0,6,1411
+O000002279,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,74,0.0,0,0.0,9,0.0,0,1,74,0.0,9,1412
+O000000626,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.009186825112860147,0,0.0,8,0.009186825112860147,0,1,21,0.0,8,1413
+O000003779,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0,0,0.0,8,0.0,0,1,63,0.0,8,1414
+O000000071,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.058027752739877064,0,0.0,1,0.058027752739877064,0,1,20,0.0,1,1415
+O000002575,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1416
+O000001515,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,1417
+O000002976,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,18,0.0,0,0.0,3,0.0,0,1,18,0.0,3,1418
+O000004289,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.00695079790815737,0,0.0,3,0.00695079790815737,0,1,18,0.0,3,1419
+O000001463,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,7,0.0,0,1,26,0.0,7,1420
+O000003755,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,4,0.0,1,1,77,0.0,4,1421
+O000004399,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,18,0.0,0,0.0,7,0.0,0,1,18,0.0,7,1422
+O000001552,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1423
+O000002770,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,18,0.0,1,0.0,5,0.0,1,1,18,0.0,5,1424
+O000003097,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,55,0.0,0,0.0,4,0.0,0,1,55,0.0,4,1425
+O000004060,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,55,0.0,0,0.0,6,0.0,0,1,55,0.0,6,1426
+O000003637,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,9,0.0,0,1,21,0.0,9,1427
+O000002527,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,3,0.0,0,1,21,0.0,3,1428
+O000001275,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,5,0.0,0,1,77,0.0,5,1429
+O000002505,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,25,0.0,0,0.0,9,0.0,0,1,25,0.0,9,1430
+O000004624,6.369426751592357,Medium,shared_ip_flag,Monitor,14,62,0.0,0,0.0,7,0.0,0,14,62,0.0,7,1431
+O000001780,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.008253540510956059,0,0.0,7,0.008253540510956059,0,1,25,0.0,7,1432
+O000003062,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,31,0.04369785207577907,0,0.0,6,0.04369785207577907,0,1,31,0.0,6,1433
+O000001375,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,7,0.0,0,1,27,0.0,7,1434
+O000003444,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,2,0.0,0,1,77,0.0,2,1435
+O000000011,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,7,0.0,0,1,77,0.0,7,1436
+O000004313,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,29,0.0,0,0.0,8,0.0,0,1,29,0.0,8,1437
+O000000204,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,25,0.0,0,0.0,6,0.0,0,1,25,0.0,6,1438
+O000000454,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,35,0.0,0,0.0,1,0.0,0,1,35,0.0,1,1439
+O000002292,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,7,0.0,0,1,16,0.0,7,1440
+O000003540,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,1,0.0,6,0.0,1,1,16,0.0,6,1441
+O000003875,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,3,0.0,0,1,16,0.0,3,1442
+O000003920,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,29,0.0,0,0.0,7,0.0,0,1,29,0.0,7,1443
+O000003708,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,59,0.04411557103195144,0,0.0,7,0.04411557103195144,0,1,59,0.0,7,1444
+O000003075,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,59,0.003935264892518078,0,0.0,5,0.003935264892518078,0,1,59,0.0,5,1445
+O000000097,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,66,0.0,1,0.0,7,0.0,1,1,66,0.0,7,1446
+O000002772,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,23,0.0,0,0.0,1,0.0,0,1,23,0.0,1,1447
+O000000961,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.049131397829211075,0,0.0,7,0.049131397829211075,0,1,28,0.0,7,1448
+O000004389,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,24,0.0,0,0.0,3,0.0,0,1,24,0.0,3,1449
+O000000942,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.0,0,0.0,4,0.0,0,1,26,0.0,4,1450
+O000000601,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.011306529822479944,0,0.0,5,0.011306529822479944,0,1,63,0.0,5,1451
+O000000073,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.0,0,0.0,1,0.0,0,1,21,0.0,1,1452
+O000000678,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,19,0.0,0,0.0,8,0.0,0,1,19,0.0,8,1453
+O000001029,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,63,0.0,0,0.0,8,0.0,0,1,63,0.0,8,1454
+O000003565,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,5,0.0,0,1,16,0.0,5,1455
+O000003415,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,20,0.0,0,0.0,6,0.0,0,1,20,0.0,6,1456
+O000003892,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.0,0,0.0,5,0.0,0,1,28,0.0,5,1457
+O000001305,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,17,0.0,0,0.0,4,0.0,0,1,17,0.0,4,1458
+O000000295,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,16,0.0,0,0.0,11,0.0,0,1,16,0.0,11,1459
+O000000941,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,20,0.05983051212525158,0,0.0,5,0.05983051212525158,0,1,20,0.0,5,1460
+O000002466,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,18,0.05196910956127678,0,0.0,3,0.05196910956127678,0,1,18,0.0,3,1461
+O000003201,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,28,0.008412578066095524,1,0.0,7,0.008412578066095524,1,1,28,0.0,7,1462
+O000003589,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,24,0.0,0,0.0,9,0.0,0,1,24,0.0,9,1463
+O000002898,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,55,0.10907218833712905,1,0.0,3,0.10907218833712905,1,1,55,0.0,3,1464
+O000004621,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,24,0.05364801110728422,0,0.0,7,0.05364801110728422,0,1,24,0.0,7,1465
+O000003543,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,26,0.09086943879034604,0,0.0,2,0.09086943879034604,0,1,26,0.0,2,1466
+O000004101,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,74,0.0,0,0.0,1,0.0,0,1,74,0.0,1,1467
+O000001109,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,66,0.0,0,0.0,9,0.0,0,1,66,0.0,9,1468
+O000000280,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1469
+O000001284,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,27,0.0,0,0.0,6,0.0,0,1,27,0.0,6,1470
+O000000275,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,21,0.1991079961771265,0,0.0,2,0.1991079961771265,0,1,21,0.0,2,1471
+O000000451,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,8,0.0,0,1,23,0.0,8,1472
+O000001649,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,3,0.0,0,1,27,0.0,3,1473
+O000002951,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,74,0.0,0,0.0,6,0.0,0,1,74,0.0,6,1474
+O000003404,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,4,0.0,0,1,27,0.0,4,1475
+O000001139,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,28,0.0,0,0.0,3,0.0,0,1,28,0.0,3,1476
+O000000147,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,19,0.0,0,0.0,4,0.0,0,1,19,0.0,4,1477
+O000004431,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,36,0.0,0,0.0,7,0.0,0,1,36,0.0,7,1478
+O000001913,6.369426751592357,Medium,shared_ip_flag,Monitor,11,76,0.0,1,0.0,6,0.0,1,11,76,0.0,6,1479
+O000001072,6.369426751592357,Medium,pincode_mismatch_flag,Monitor,1,16,0.0,0,0.0,2,0.0,0,1,16,0.0,2,1480
+O000000272,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,28,0.04318211914810315,0,0.0,5,0.04318211914810315,0,1,28,0.0,5,1481
+O000003673,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,23,0.0,0,0.0,4,0.0,0,1,23,0.0,4,1482
+O000001455,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0794242062741946,0,0.0,5,0.0794242062741946,0,1,77,0.0,5,1483
+O000003480,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,27,0.0,0,0.0,2,0.0,0,1,27,0.0,2,1484
+O000002992,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,0,0.0,3,0.0,0,1,77,0.0,3,1485
+O000002135,6.369426751592357,Medium,pincode_reuse_flag,Monitor,1,77,0.0,1,0.0,9,0.0,1,1,77,0.0,9,1486
+O000002472,6.369426751592357,Medium,high_user_refund_flag,Monitor,1,28,0.0,0,0.0,4,0.0,0,1,28,0.0,4,1487
+O000002619,6.369426751592357,Medium,"late_night_order_flag, cod_flag",Monitor,1,24,0.0,0,0.0,4,0.0,0,1,24,0.0,4,1488
+O000001344,6.369426751592357,Medium,high_user_rto_flag,Monitor,1,21,0.0,0,0.0,5,0.0,0,1,21,0.0,5,1489

@@ -1,0 +1,391 @@
+2026-05-19 23:37:20,026 - INFO - ETL Pipeline Started
+2026-05-19 23:37:20,027 - INFO - STEP 1: Loading datasets
+2026-05-19 23:37:20,076 - INFO - users.csv loaded successfully
+2026-05-19 23:37:20,406 - INFO - sessions.csv loaded successfully
+2026-05-19 23:37:20,462 - INFO - orders.csv loaded successfully
+2026-05-19 23:37:20,506 - INFO - order_items.csv loaded successfully
+2026-05-19 23:37:20,556 - INFO - payments.csv loaded successfully
+2026-05-19 23:37:20,609 - INFO - shipments.csv loaded successfully
+2026-05-19 23:37:20,667 - INFO - refunds.csv loaded successfully
+2026-05-19 23:37:20,706 - INFO - coupons.csv loaded successfully
+2026-05-19 23:37:20,759 - INFO - products.json loaded successfully
+2026-05-19 23:37:20,786 - INFO - meta.json loaded successfully
+2026-05-19 23:37:20,787 - INFO - Meta keys: ['generated_at', 'seed', 'observation_start', 'observation_end', 'config', 'rows', 'known_data_issues_intentionally_included', 'notes']
+2026-05-19 23:37:20,787 - INFO - Tables extracted: ['users', 'sessions', 'orders', 'order_items', 'payments', 'shipments', 'refunds', 'coupons', 'products', 'meta']
+2026-05-19 23:37:20,788 - INFO - STEP 2: Validating dataset schema
+2026-05-19 23:37:20,790 - INFO - Schema validation passed successfully
+2026-05-19 23:37:20,792 - INFO - STEP 3: Running Data Quality Audit
+2026-05-19 23:37:20,793 - INFO - ============================================================
+2026-05-19 23:37:20,794 - INFO - DATA AUDIT REPORT: users
+2026-05-19 23:37:20,794 - INFO - ============================================================
+2026-05-19 23:37:20,795 - INFO - Shape: (3200, 7)
+2026-05-19 23:37:20,796 - INFO - Columns: ['user_id', 'signup_date', 'city_tier', 'segment', 'home_pincode', 'primary_device_id', 'risk_profile']
+2026-05-19 23:37:20,798 - INFO - Missing Values:
+2026-05-19 23:37:20,805 - INFO - user_id               0
+signup_date           0
+city_tier             0
+segment               0
+home_pincode         25
+primary_device_id     0
+risk_profile          0
+dtype: int64
+2026-05-19 23:37:20,808 - INFO - Unique Values:
+2026-05-19 23:37:20,823 - INFO - user_id              3200
+signup_date           248
+city_tier               3
+segment                 3
+home_pincode           68
+primary_device_id    3141
+risk_profile            5
+dtype: int64
+2026-05-19 23:37:20,828 - INFO - Numeric Summary:
+2026-05-19 23:37:20,845 - INFO -          city_tier   home_pincode
+count  3200.000000    3175.000000
+mean      1.907188  573379.468031
+std       0.697747    4585.027731
+min       1.000000  563966.000000
+25%       1.000000  569539.000000
+50%       2.000000  574441.000000
+75%       2.000000  577522.000000
+max       3.000000  579884.000000
+2026-05-19 23:37:20,872 - INFO - Exact Duplicates: 0
+2026-05-19 23:37:20,873 - INFO - ============================================================
+2026-05-19 23:37:20,873 - INFO - DATA AUDIT REPORT: sessions
+2026-05-19 23:37:20,873 - INFO - ============================================================
+2026-05-19 23:37:20,874 - INFO - Shape: (104683, 9)
+2026-05-19 23:37:20,874 - INFO - Columns: ['session_id', 'session_ts', 'user_id', 'channel', 'device', 'device_id', 'ip_hash', 'pincode', 'promo_flag']
+2026-05-19 23:37:20,875 - INFO - Missing Values:
+2026-05-19 23:37:20,911 - INFO - session_id        0
+session_ts        0
+user_id       19497
+channel           0
+device          732
+device_id         0
+ip_hash           0
+pincode         653
+promo_flag        0
+dtype: int64
+2026-05-19 23:37:20,912 - INFO - Unique Values:
+2026-05-19 23:37:20,998 - INFO - session_id    104422
+session_ts    104075
+user_id         3152
+channel           15
+device             2
+device_id      21553
+ip_hash       102742
+pincode         5307
+promo_flag         2
+dtype: int64
+2026-05-19 23:37:21,000 - INFO - Numeric Summary:
+2026-05-19 23:37:21,026 - INFO -              pincode     promo_flag
+count  104030.000000  104683.000000
+mean   571897.643295       0.154686
+std      5318.359935       0.361607
+min    561001.000000       0.000000
+25%    567586.250000       0.000000
+50%    572495.000000       0.000000
+75%    576088.000000       0.000000
+max    579884.000000       1.000000
+2026-05-19 23:37:21,164 - INFO - Exact Duplicates: 261
+2026-05-19 23:37:21,164 - INFO - ============================================================
+2026-05-19 23:37:21,165 - INFO - DATA AUDIT REPORT: orders
+2026-05-19 23:37:21,165 - INFO - ============================================================
+2026-05-19 23:37:21,165 - INFO - Shape: (4637, 18)
+2026-05-19 23:37:21,166 - INFO - Columns: ['order_id', 'session_id', 'user_id', 'order_ts', 'channel', 'device', 'device_id', 'ip_hash', 'shipping_pincode', 'city_tier', 'payment_method', 'coupon_id', 'gross_amount', 'discount_amount', 'shipping_amount', 'net_amount', 'promo_flag', 'order_status']
+2026-05-19 23:37:21,166 - INFO - Missing Values:
+2026-05-19 23:37:21,170 - INFO - order_id               0
+session_id             0
+user_id              676
+order_ts               0
+channel                0
+device                30
+device_id              0
+ip_hash                0
+shipping_pincode      37
+city_tier            676
+payment_method         0
+coupon_id           3709
+gross_amount           0
+discount_amount        0
+shipping_amount        0
+net_amount             0
+promo_flag             0
+order_status           0
+dtype: int64
+2026-05-19 23:37:21,172 - INFO - Unique Values:
+2026-05-19 23:37:21,182 - INFO - order_id            4626
+session_id          4625
+user_id             1970
+order_ts            4626
+channel               15
+device                 2
+device_id           2572
+ip_hash             4538
+shipping_pincode     690
+city_tier              3
+payment_method         5
+coupon_id             14
+gross_amount        4024
+discount_amount       47
+shipping_amount      282
+net_amount          4320
+promo_flag             2
+order_status           2
+dtype: int64
+2026-05-19 23:37:21,185 - INFO - Numeric Summary:
+2026-05-19 23:37:21,200 - INFO -        shipping_pincode    city_tier  ...     net_amount   promo_flag
+count       4600.000000  3961.000000  ...    4637.000000  4637.000000
+mean      572170.861304     1.897248  ...    6271.957173     0.171878
+std         5218.257943     0.694346  ...    7486.547659     0.377315
+min       561020.000000     1.000000  ...     113.640000     0.000000
+25%       568375.000000     1.000000  ...    1929.020000     0.000000
+50%       572788.000000     2.000000  ...    4338.800000     0.000000
+75%       576334.000000     2.000000  ...    8241.500000     0.000000
+max       579884.000000     3.000000  ...  247966.080000     1.000000
+
+[8 rows x 7 columns]
+2026-05-19 23:37:21,252 - INFO - Exact Duplicates: 11
+2026-05-19 23:37:21,253 - INFO - ============================================================
+2026-05-19 23:37:21,253 - INFO - DATA AUDIT REPORT: order_items
+2026-05-19 23:37:21,254 - INFO - ============================================================
+2026-05-19 23:37:21,254 - INFO - Shape: (11533, 4)
+2026-05-19 23:37:21,254 - INFO - Columns: ['order_id', 'product_id', 'quantity', 'unit_price']
+2026-05-19 23:37:21,255 - INFO - Missing Values:
+2026-05-19 23:37:21,259 - INFO - order_id      0
+product_id    0
+quantity      0
+unit_price    0
+dtype: int64
+2026-05-19 23:37:21,261 - INFO - Unique Values:
+2026-05-19 23:37:21,268 - INFO - order_id      4626
+product_id     260
+quantity        14
+unit_price     260
+dtype: int64
+2026-05-19 23:37:21,270 - INFO - Numeric Summary:
+2026-05-19 23:37:21,279 - INFO -            quantity    unit_price
+count  11533.000000  11533.000000
+mean       2.033556   1220.727114
+std        1.101745   1442.820661
+min        1.000000     73.570000
+25%        1.000000    387.160000
+50%        2.000000    765.680000
+75%        3.000000   1458.070000
+max       24.000000  10319.100000
+2026-05-19 23:37:21,303 - INFO - Exact Duplicates: 23
+2026-05-19 23:37:21,303 - INFO - ============================================================
+2026-05-19 23:37:21,304 - INFO - DATA AUDIT REPORT: payments
+2026-05-19 23:37:21,304 - INFO - ============================================================
+2026-05-19 23:37:21,304 - INFO - Shape: (6200, 8)
+2026-05-19 23:37:21,305 - INFO - Columns: ['payment_id', 'order_id', 'attempt_no', 'payment_ts', 'payment_method', 'payment_status', 'failure_reason', 'amount']
+2026-05-19 23:37:21,305 - INFO - Missing Values:
+2026-05-19 23:37:21,309 - INFO - payment_id           0
+order_id             0
+attempt_no           0
+payment_ts           0
+payment_method       0
+payment_status       0
+failure_reason    4560
+amount               0
+dtype: int64
+2026-05-19 23:37:21,311 - INFO - Unique Values:
+2026-05-19 23:37:21,321 - INFO - payment_id        6182
+order_id          4626
+attempt_no           8
+payment_ts        6180
+payment_method       5
+payment_status       6
+failure_reason       5
+amount            4320
+dtype: int64
+2026-05-19 23:37:21,325 - INFO - Numeric Summary:
+2026-05-19 23:37:21,336 - INFO -         attempt_no         amount
+count  6200.000000    6200.000000
+mean      1.376774    6159.585666
+std       0.809670    7374.209908
+min       1.000000     113.640000
+25%       1.000000    1759.830000
+50%       1.000000    4180.830000
+75%       1.000000    8208.005000
+max       8.000000  247966.080000
+2026-05-19 23:37:21,361 - INFO - Exact Duplicates: 18
+2026-05-19 23:37:21,361 - INFO - ============================================================
+2026-05-19 23:37:21,362 - INFO - DATA AUDIT REPORT: shipments
+2026-05-19 23:37:21,362 - INFO - ============================================================
+2026-05-19 23:37:21,362 - INFO - Shape: (4558, 7)
+2026-05-19 23:37:21,363 - INFO - Columns: ['shipment_id', 'order_id', 'carrier', 'shipped_ts', 'delivered_ts', 'rto_ts', 'shipment_status']
+2026-05-19 23:37:21,363 - INFO - Missing Values:
+2026-05-19 23:37:21,367 - INFO - shipment_id           0
+order_id              0
+carrier               0
+shipped_ts            0
+delivered_ts        330
+rto_ts             4228
+shipment_status       0
+dtype: int64
+2026-05-19 23:37:21,369 - INFO - Unique Values:
+2026-05-19 23:37:21,377 - INFO - shipment_id        4549
+order_id           4538
+carrier               4
+shipped_ts         4549
+delivered_ts       4218
+rto_ts              330
+shipment_status       5
+dtype: int64
+2026-05-19 23:37:21,387 - INFO - Exact Duplicates: 9
+2026-05-19 23:37:21,387 - INFO - ============================================================
+2026-05-19 23:37:21,388 - INFO - DATA AUDIT REPORT: refunds
+2026-05-19 23:37:21,388 - INFO - ============================================================
+2026-05-19 23:37:21,390 - INFO - Shape: (531, 6)
+2026-05-19 23:37:21,391 - INFO - Columns: ['refund_id', 'order_id', 'refund_ts', 'refund_amount', 'refund_reason', 'refund_status']
+2026-05-19 23:37:21,391 - INFO - Missing Values:
+2026-05-19 23:37:21,394 - INFO - refund_id        0
+order_id         0
+refund_ts        0
+refund_amount    0
+refund_reason    3
+refund_status    0
+dtype: int64
+2026-05-19 23:37:21,397 - INFO - Unique Values:
+2026-05-19 23:37:21,402 - INFO - refund_id        530
+order_id         530
+refund_ts        530
+refund_amount    342
+refund_reason      8
+refund_status      3
+dtype: int64
+2026-05-19 23:37:21,404 - INFO - Numeric Summary:
+2026-05-19 23:37:21,411 - INFO -        refund_amount
+count     531.000000
+mean     3392.505405
+std      5038.480229
+min         0.000000
+25%         0.000000
+50%      1611.130000
+75%      4946.380000
+max     37905.550000
+2026-05-19 23:37:21,428 - INFO - Exact Duplicates: 1
+2026-05-19 23:37:21,428 - INFO - ============================================================
+2026-05-19 23:37:21,429 - INFO - DATA AUDIT REPORT: coupons
+2026-05-19 23:37:21,429 - INFO - ============================================================
+2026-05-19 23:37:21,429 - INFO - Shape: (15, 9)
+2026-05-19 23:37:21,429 - INFO - Columns: ['coupon_id', 'coupon_type', 'discount_value', 'max_discount', 'min_cart_value', 'new_user_only', 'allowed_category', 'start_date', 'end_date']
+2026-05-19 23:37:21,430 - INFO - Missing Values:
+2026-05-19 23:37:21,432 - INFO - coupon_id           0
+coupon_type         0
+discount_value      0
+max_discount        0
+min_cart_value      0
+new_user_only       0
+allowed_category    7
+start_date          0
+end_date            0
+dtype: int64
+2026-05-19 23:37:21,435 - INFO - Unique Values:
+2026-05-19 23:37:21,438 - INFO - coupon_id           14
+coupon_type          2
+discount_value       8
+max_discount         7
+min_cart_value       6
+new_user_only        2
+allowed_category     4
+start_date          12
+end_date            12
+dtype: int64
+2026-05-19 23:37:21,442 - INFO - Numeric Summary:
+2026-05-19 23:37:21,453 - INFO -        discount_value  max_discount  min_cart_value  new_user_only
+count       15.000000     15.000000       15.000000      15.000000
+mean        30.806667    240.000000      859.000000       0.133333
+std         55.783212    121.772622      297.129121       0.351866
+min          0.100000     80.000000      399.000000       0.000000
+25%          0.125000    135.000000      699.000000       0.000000
+50%          0.200000    250.000000      799.000000       0.000000
+75%         40.200000    300.000000      999.000000       0.000000
+max        150.000000    500.000000     1299.000000       1.000000
+2026-05-19 23:37:21,474 - INFO - Exact Duplicates: 1
+2026-05-19 23:37:21,475 - INFO - ============================================================
+2026-05-19 23:37:21,475 - INFO - DATA AUDIT REPORT: products
+2026-05-19 23:37:21,476 - INFO - ============================================================
+2026-05-19 23:37:21,476 - INFO - Shape: (260, 6)
+2026-05-19 23:37:21,476 - INFO - Columns: ['product_id', 'category', 'brand', 'price', 'cost', 'rating']
+2026-05-19 23:37:21,477 - INFO - Missing Values:
+2026-05-19 23:37:21,479 - INFO - product_id    0
+category      0
+brand         0
+price         0
+cost          0
+rating        0
+dtype: int64
+2026-05-19 23:37:21,481 - INFO - Unique Values:
+2026-05-19 23:37:21,486 - INFO - product_id    260
+category        7
+brand           7
+price         260
+cost          260
+rating         23
+dtype: int64
+2026-05-19 23:37:21,490 - INFO - Numeric Summary:
+2026-05-19 23:37:21,504 - INFO -               price         cost      rating
+count    260.000000   260.000000  260.000000
+mean    1256.069615   832.314885    4.041154
+std     1490.273746   999.227421    0.472934
+min       73.570000    46.280000    2.700000
+25%      394.697500   243.365000    3.700000
+50%      770.520000   505.980000    4.000000
+75%     1490.402500   942.657500    4.400000
+max    10319.100000  6177.970000    5.000000
+2026-05-19 23:37:21,520 - INFO - Exact Duplicates: 0
+2026-05-19 23:37:21,520 - INFO - Data Quality Audit Completed
+2026-05-19 23:37:21,521 - INFO - STEP 4: Cleaning Layer Started
+2026-05-19 23:37:22,024 - INFO - Tables loaded for cleaning: ['users', 'sessions', 'orders', 'order_items', 'payments', 'shipments', 'refunds', 'coupons', 'products', 'meta']
+2026-05-19 23:37:22,025 - INFO - STEP 5:Handling missing values
+2026-05-19 23:37:22,030 - INFO - Users after missing handling: 3200
+2026-05-19 23:37:22,111 - INFO - Missing value handling completed
+2026-05-19 23:37:22,112 - INFO - STEP 6:Removing duplicates with business logic
+2026-05-19 23:37:22,118 - INFO - Users after dedupe: 3200
+2026-05-19 23:37:22,251 - INFO - Sessions after dedupe: 104422
+2026-05-19 23:37:22,274 - INFO - Orders after dedupe: 4626
+2026-05-19 23:37:22,278 - INFO - Order Items after dedupe: 11510
+2026-05-19 23:37:22,302 - INFO - Payments after dedupe: 6182
+2026-05-19 23:37:22,307 - INFO - Shipments after dedupe: 4549
+2026-05-19 23:37:22,309 - INFO - Refunds after dedupe: 530
+2026-05-19 23:37:22,325 - INFO - Coupons after dedupe: 14
+2026-05-19 23:37:22,327 - INFO - Products after dedupe: 260
+2026-05-19 23:37:22,327 - INFO - STEP 7:Validating primary key uniqueness
+2026-05-19 23:37:22,343 - INFO - Primary key validation passed
+2026-05-19 23:37:22,347 - INFO - STEP 8:Validating and enforcing foreign key integrity
+2026-05-19 23:37:22,354 - INFO - Invalid orders (user_id mismatch): 675
+2026-05-19 23:37:22,452 - INFO - Invalid orders (session_id mismatch): 0
+2026-05-19 23:37:22,532 - INFO - Invalid order_items (order_id mismatch): 1682
+2026-05-19 23:37:22,537 - INFO - Invalid payments (order_id mismatch): 842
+2026-05-19 23:37:22,545 - INFO - Invalid shipments (order_id mismatch): 668
+2026-05-19 23:37:22,552 - INFO - Invalid refunds (order_id mismatch): 68
+2026-05-19 23:37:22,555 - INFO - Foreign key integrity enforced successfully
+2026-05-19 23:37:22,585 - INFO - STEP 9: Starting Feature Engineering Layer
+2026-05-19 23:37:24,487 - INFO - High Risk %: 10.04%
+2026-05-19 23:37:24,488 - INFO - Medium Risk %: 27.71%
+2026-05-19 23:37:24,489 - INFO - Low Risk %: 62.25%
+2026-05-19 23:37:24,635 - WARNING - 4 duplicate order_id rows found. Fixing...
+2026-05-19 23:37:24,643 - INFO - Duplicates removed successfully
+2026-05-19 23:37:24,643 - INFO - Final validation passed: one row per order confirmed
+2026-05-19 23:37:24,645 - INFO - High Risk Orders Count: 395
+2026-05-19 23:37:24,645 - INFO - High Risk Percentage: 10.0%
+2026-05-19 23:37:24,646 - INFO - Total Orders After Feature Engineering: 3951
+2026-05-19 23:37:24,682 - INFO - STEP 10: Building Executive Monitoring Layer
+2026-05-19 23:37:24,687 - INFO - Investigation Precision Proxy: 64.05%
+2026-05-19 23:37:24,691 - INFO - Estimated Preventable Loss (North Star): ₹1445945.59
+2026-05-19 23:37:24,693 - INFO - Executive Monitoring Layer generated successfully
+2026-05-19 23:37:24,694 - INFO - STEP 13: Building final analytical outputs
+2026-05-19 23:37:24,769 - INFO - fact_orders_enriched.csv generated successfully
+2026-05-19 23:37:25,900 - INFO - fact_user_risk_weekly.csv generated successfully
+2026-05-19 23:37:25,908 - INFO - Investigation queue size: 1489
+2026-05-19 23:37:25,929 - INFO -  investigation_queue.csv generated successfully
+2026-05-19 23:37:25,931 - INFO - All required analytical outputs generated successfully
+2026-05-19 23:37:25,935 - INFO - Generating README.md
+2026-05-19 23:37:26,129 - INFO - README generated successfully at c:\Users\DeLL\OneDrive\Desktop\KomalKaur_Capstone_FraudMonitoring\README.md
+2026-05-19 23:37:26,132 - INFO - PIPELINE METRICS
+2026-05-19 23:37:26,133 - INFO - Users: 3200
+2026-05-19 23:37:26,133 - INFO - Orders: 3951
+2026-05-19 23:37:26,133 - INFO - Payments: 5340
+2026-05-19 23:37:26,134 - INFO - Refunds: 462
+2026-05-19 23:37:26,134 - INFO - ETL Pipeline Completed Successfully in 6.11 seconds
